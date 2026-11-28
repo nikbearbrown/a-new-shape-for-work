@@ -39,36 +39,35 @@ For Interpreters and Translators, my estimate from the rounded dashboard shares 
 
 **Claim.** A task with no exact text match in the Anthropic file contributes zero to the AI overlay ([`scripts/build_profiles.py` line 110](https://github.com/nikbearbrown/a-new-shape-for-work/blob/main/scripts/build_profiles.py#L110), `pen or 0`). The manuscript notes this ([line 66](https://github.com/nikbearbrown/a-new-shape-for-work/blob/main/paper/manuscript.md#L66)). Some of the 157 look like reworded versions of tasks the Anthropic file does score. If they are the same tasks, a few occupations are understated.
 
-**What the 157 are.** None involve encoding problems. Grouped by similarity to the closest Anthropic wording (`missing-ai-joins-review.csv`): about 23–33 differ by a letter or word (depending on the matching method), about 30 are reworded, and about 90 are new or unrelated. Of the near-identical group, only one has a nonzero score (Database Architects, 0.82), so the headline values do not move.
+**What the 157 are.** None involve encoding problems. Earlier I grouped them by text similarity to the closest Anthropic wording (`missing-ai-joins-review.csv`) and proposed likely matches. I have since checked them by O*NET Task ID, which is stronger evidence, and it changes some of those proposals (below).
 
-**Reworded examples that need a human decision.** The judgments below are my proposals, not confirmed matches.
+**Task ID check.** O*NET gives every task a Task ID, and the ID survives rewording: of the 13,764 occupation + Task ID pairs found in both O*NET 31.0 and the O*NET task list Anthropic published, 1,087 were reworded, with a median text similarity of 0.99. A retired task's replacement gets a new ID. Matching the 157 by occupation and Task ID (`task_id_check.py`):
 
-| Occupation | Current O*NET wording | Anthropic file wording | Score | My proposed judgment (not confirmed) |
-| --- | --- | --- | --- | --- |
-| Paralegals and Legal Assistants (23-2011.00) | Prepare, edit, or review legal documents, including legislation, briefs, pleadings… | Prepare legal documents, including briefs, pleadings… ([line 12565](https://github.com/nikbearbrown/a-new-shape-for-work/blob/main/research-data/sources/anthropic-task-penetration.csv#L12565)) | 0.7341 | Same core task, broadened. Likely a match |
-| Hydrologists (19-2043.00) | Prepare reports or presentations describing research results… | Prepare written and oral reports describing research results… ([line 12846](https://github.com/nikbearbrown/a-new-shape-for-work/blob/main/research-data/sources/anthropic-task-penetration.csv#L12846)) | 0.943 | Same task. Likely a match |
-| Epidemiologists (19-1041.00) | Write articles for publication in professional journals. | Review manuscripts for publication in professional journals. ([line 15065](https://github.com/nikbearbrown/a-new-shape-for-work/blob/main/research-data/sources/anthropic-task-penetration.csv#L15065)) | 0.7239 | Different task (writing vs reviewing). Not a match |
+| Result | Tasks |
+| --- | --- |
+| Same Task ID, reworded, scored by Anthropic | 28 |
+| Task ID not in Anthropic's list (new or replacement task) | 127 |
+| Same Task ID, no Anthropic score | 2 |
 
-Older O*NET releases used the shorter paralegal wording (e.g. a 2012 archived My Next Move profile); the current O*NET page uses the longer one. I have not confirmed which release changed it.
+All 28 same-ID matches score 0.0, so recovering them turns "missing" into true zeros: overall coverage rises from 99.12% to 99.25% of task weight, and no AI index value changes.
 
-**Effect for paralegals.** Recomputing from `page/data/onet.json` (reproduces the published values to within rounding):
+**Correction to my earlier proposals.** The examples I had called likely matches are replacement tasks with new IDs, not rewordings:
 
-| Paralegals, ordinal model | Published | If the reworded task used 0.7341 |
-| --- | --- | --- |
-| Produce AI-weighted share | 0.0% | 12% |
-| Total AI index | 11% | 24% |
+| Occupation | O*NET 31.0 task (ID) | Anthropic-scored task (ID) | Score |
+| --- | --- | --- | --- |
+| Paralegals and Legal Assistants (23-2011.00) | Prepare, edit, or review legal documents, including legislation, briefs, pleadings… (23994) | Prepare legal documents, including briefs, pleadings… (1634, retired) | 0.7341 |
+| Hydrologists (19-2043.00) | Prepare reports or presentations describing research results… (24022) | Prepare written and oral reports describing research results… (18618, retired) | 0.943 |
+| Database Architects (15-1243.00) | Establish and calculate optimum values for database parameters, using manuals and calculators. (21654) | Same wording, listed under Database Administrators (1304) | 0.8195 |
 
-Hydrologists' Produce AI share is also 0.0, and the unmatched reports task is one reason ([`activity-profiles.csv` line 3946](https://github.com/nikbearbrown/a-new-shape-for-work/blob/main/research-data/activity-profiles.csv#L3946)).
+Epidemiologists' "Write articles for publication in professional journals" (23961) is also a new task, as I had judged.
 
-**How the proposed matches could be confirmed.**
+**Decision needed.** Whether a replacement task may inherit its predecessor's score is a method choice: (A) strict, same Task ID only; (B) generous, replacements inherit; (C) report both, strict in the headline and generous as a sensitivity check. I suggest C. For paralegals (ordinal model), the AI index is 11.4% as published, 13.6% with missing tasks excluded instead of counted as zero, and 23.6% if the replacement inherits 0.7341. Hydrologists go from 0.0% to 5.0% under B.
 
-1. **O*NET Task IDs.** O*NET gives every task statement a Task ID. If the old wording (in the Anthropic file) and the new wording (in O*NET 31.0) carry the same Task ID across releases, O*NET itself treats them as one task that was reworded. I have not yet checked whether O*NET keeps the ID when it rewords a task, or which release the Anthropic file used.
-2. **A second, independent reviewer**, as the manuscript proposes for phase tags, with disagreements adjudicated.
-3. **A stated rule for each pair:** match only when the action, the object and the purpose are the same. A different action (writing vs reviewing) is a different task, however similar the wording.
+**Sources for the check.** O*NET 31.0 Task Statements (onetcenter.org) and `onet_task_statements.csv` from Anthropic's EconomicIndex dataset on Hugging Face (commit a797372). Neither file is in this repo; `task_id_check.py` takes both as arguments.
 
 **Proposed change.**
 
-1. A reviewed crosswalk for the reworded group, with the evidence and reason for each match or non-match. No fuzzy matching at run time.
+1. A crosswalk keyed by O*NET Task ID for the 28 same-ID matches, plus the replacement pairs under whichever option Nik chooses. No fuzzy matching at run time.
 2. Report unmatched tasks as unavailable rather than zero, with each occupation's share of unavailable task weight, as Section 3.5 suggests.
 
 ## 4. Ad-side coverage across all occupations [section 5]
@@ -87,6 +86,6 @@ Across the 429 occupations with 50 or more retained ads, the median share of top
 
 1. Can I get the per-occupation phrase counts from the cluster run (counts only) to measure the clearance fix?
 2. For the reworded-task review, should the crosswalk live in `tags/` with `reviewed_by`, or stay in this folder until reviewed?
-3. Would you like a second reviewer for the proposed matches, and is the O*NET Task ID check the evidence you would accept?
+3. For replacement tasks with new Task IDs (e.g. paralegals 1634 → 23994): strict (A), generous (B), or report both (C)?
 
 My venue recommendation is in its own issue: [#5 Venue recommendation: Work, Employment and Society](https://github.com/nikbearbrown/a-new-shape-for-work/issues/5). Mayank's recommendation (Big Data & Society) is in `notes/mayank-bhadrasen/` on the `mayank/notes-folder` branch.
