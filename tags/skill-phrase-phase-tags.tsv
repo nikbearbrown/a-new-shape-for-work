@@ -1664,7 +1664,6 @@ $5 million+ project experience (estimating/managing)	plan	rule	draft
 <li>tax planning</li>	plan	rule	draft
 <li>tax preparation</li>	produce	rule	draft
 a & e design	plan	rule	draft
-a current valid dod security clearance	sustain	rule	draft
 a minimum of 7 years of formal project management experience with at least 5 years of experience working in it or with systems	coordinate	rule	draft
 a.d.a. requirements	understand	rule	draft
 a.i.a construction contracts	produce	rule	draft
@@ -1935,7 +1934,6 @@ ability to learn new project management software	coordinate	rule	draft
 ability to learn plc programming	produce	rule	draft
 ability to learn quickly and adapt to changing requirements	understand	rule	draft
 ability to leverage technology for process automation	produce	rule	draft
-ability to maintain a u.s. doe qlevel security clearance	sustain	rule	draft
 ability to maintain accuracy and consistency	check	rule	draft
 ability to maintain accurate and complete documentation	produce	rule	draft
 ability to maintain accurate records and documentation	produce	rule	draft
@@ -2002,18 +2000,6 @@ ability to multitask and work without direction supervision	coordinate	rule	draf
 ability to navigate compliance requirements	check	rule	draft
 ability to notify patient care manager or designee whenever leaving caremount medical premises during scheduled work hours	produce	rule	draft
 ability to obtain a hspd12 personal identity verification credential	check	rule	draft
-ability to obtain a security clearance	sustain	rule	draft
-ability to obtain a ts/sci security clearance	sustain	rule	draft
-ability to obtain a u.s. security clearance	sustain	rule	draft
-ability to obtain a us government security clearance	sustain	rule	draft
-ability to obtain airport security clearance	sustain	rule	draft
-ability to obtain and hold a u.s. government security clearance	sustain	rule	draft
-ability to obtain and maintain a dod secret security clearance	sustain	rule	draft
-ability to obtain and maintain a dod security clearance	sustain	rule	draft
-ability to obtain and maintain a u.s. doe qlevel security clearance	sustain	rule	draft
-ability to obtain and maintain a us doe qlevel security clearance	sustain	rule	draft
-ability to obtain security clearance	sustain	rule	draft
-ability to obtain/maintain base access credentials (dbids) and a dod security clearance	sustain	rule	draft
 ability to offer peer technical assessments	understand	rule	draft
 ability to organize plan coordinate and evaluate nursing services and apply nursing techniques	plan	rule	draft
 ability to organize work and delegate and supervise others	coordinate	rule	draft
@@ -2153,7 +2139,6 @@ ability to read blueprints and schematics	understand	rule	draft
 ability to read improvement plans	plan	rule	draft
 ability to read interpret and understand schematics	understand	rule	draft
 ability to read plans and specifications	plan	rule	draft
-ability to receive a topsecret u.s. government security clearance	sustain	rule	draft
 ability to receive delegation	coordinate	rule	draft
 ability to recognize impending crisis situations and institute preventive measures	sustain	rule	draft
 ability to recommend document and assist with implementation of work procedures	produce	rule	draft
@@ -2789,13 +2774,8 @@ actionable plan creation	plan	rule	draft
 actionoriented reporting	produce	rule	draft
 actionscript programming	produce	rule	draft
 activation and validation tests	check	rule	draft
-active and transferable secret u.s. government issued security clearance	sustain	rule	draft
-active and transferable top secret u.s. government issued security clearance	sustain	rule	draft
-active and transferable u.s. government issued secret security clearance	sustain	rule	draft
 active commitment to advancing kidney research	understand	rule	draft
 active construction	produce	rule	draft
-active dod top secret/sci security clearance	sustain	rule	draft
-active government security clearance	sustain	rule	draft
 active participation in bedside shift report safety huddles multidisciplinary patient rounds and hourly rounding	produce	rule	draft
 active participation in implementation and improvement of financial systems	produce	rule	draft
 active participation in patient care conferences	produce	rule	draft
@@ -2803,24 +2783,7 @@ active participation in quality improvement initiatives	check	rule	draft
 active participation in the patient safety program	sustain	rule	draft
 active project monitoring	sustain	rule	draft
 active requirements	understand	rule	draft
-active secret federal security clearance	sustain	rule	draft
-active secret or top secret/sci security clearance	sustain	rule	draft
-active secret security clearance	sustain	rule	draft
-active secret u.s. government issued security clearance	sustain	rule	draft
-active secretlevel security clearance	sustain	rule	draft
-active security clearance	sustain	rule	draft
-active security clearance (desirable)	sustain	rule	draft
-active security clearance (secret or top secret)	sustain	rule	draft
-active security clearance (ts preferred)	sustain	rule	draft
-active top secret security clearance with ssbi	sustain	rule	draft
-active top secret/sci (ts/sci) security clearance	sustain	rule	draft
 active transportation planning	plan	rule	draft
-active ts security clearance	sustain	rule	draft
-active ts/sci full scope poly	plan	rule	draft
-active ts/sci security clearance	sustain	rule	draft
-active ts/sci with full scope poly	plan	rule	draft
-active u.s. government security clearance	sustain	rule	draft
-active u.s. security clearance of top secret/sci level	sustain	rule	draft
 actively monitors patients with core measures diagnoses	understand	rule	draft
 actively participate in committees and qa/pi activities	check	rule	draft
 actively participates in business development meetings	produce	rule	draft
@@ -11757,7 +11720,6 @@ credit documentation	produce	rule	draft
 credit facility reporting	produce	rule	draft
 credit monitoring	sustain	rule	draft
 credit reconciliation	check	rule	draft
-credit security clearance	sustain	rule	draft
 crestron programming	produce	rule	draft
 crew coordination	coordinate	rule	draft
 crew inspection	check	rule	draft
@@ -12823,7 +12785,6 @@ defense development	produce	rule	draft
 defense eligibility enrollment reporting system (deers)	produce	rule	draft
 defense joint military pay systems (djms) verification	check	rule	draft
 defense project management	coordinate	rule	draft
-defense secret security clearance	sustain	rule	draft
 defense software development	produce	rule	draft
 defensive coding	produce	rule	draft
 defensive cyber assessments	understand	rule	draft
@@ -13014,11 +12975,6 @@ department maintenance participation	sustain	rule	draft
 department of defense and department of the navy policy on employment of annuitants compliance	check	rule	draft
 department of defense architecture framework (dodaf)	plan	rule	draft
 department of defense project management	coordinate	rule	draft
-department of defense secret security clearance	sustain	rule	draft
-department of defense secretlevel security clearance	sustain	rule	draft
-department of defense security clearance	sustain	rule	draft
-department of defense top secret/sci security clearance	sustain	rule	draft
-department of defense ts/sci w/poly security	sustain	rule	draft
 department of financial services (dfs) requirements	understand	rule	draft
 department of health compliance	check	rule	draft
 department of health requirements	understand	rule	draft
@@ -14043,7 +13999,6 @@ dft methodologies (design for testability)	plan	rule	draft
 dg system design practices	plan	rule	draft
 dhhs rule compliance	check	rule	draft
 dhmrsi workload documentation	produce	rule	draft
-dhs security clearance	sustain	rule	draft
 diabetes monitoring	sustain	rule	draft
 diabetic patient care	produce	rule	draft
 diabetic patient needs assessment and management	understand	rule	draft
@@ -14802,7 +14757,6 @@ dod architecture framework	plan	rule	draft
 dod architecture framework (dodaf)	plan	rule	draft
 dod audit policies	check	rule	draft
 dod audit readiness	check	rule	draft
-dod confidential security clearance	sustain	rule	draft
 dod construction	produce	rule	draft
 dod construction acquisition package	produce	rule	draft
 dod construction projects	produce	rule	draft
@@ -14814,8 +14768,6 @@ dod cyber test environments	check	rule	draft
 dod directive5000.01 program management	coordinate	rule	draft
 dod idam strategy and reference architecture	plan	rule	draft
 dod open systems architecture	plan	rule	draft
-dod personal security clearance	sustain	rule	draft
-dod personnel security clearance	sustain	rule	draft
 dod planning and budget/contracting procedures	plan	rule	draft
 dod program management	coordinate	rule	draft
 dod related cloud based migration or implementation	produce	rule	draft
@@ -14823,34 +14775,20 @@ dod related cloudbased migration or implementation	produce	rule	draft
 dod requirements	understand	rule	draft
 dod research development testing and evaluation experience	check	rule	draft
 dod retired military members appointment policy compliance	check	rule	draft
-dod secret level security clearance	sustain	rule	draft
-dod secret security clearance	sustain	rule	draft
-dod secret security clearance or higher	sustain	rule	draft
 dod security	sustain	rule	draft
-dod security clearance	sustain	rule	draft
 dod security clearance investigation	sustain	rule	draft
-dod security clearances	sustain	rule	draft
 dod security+	sustain	rule	draft
 dod software engineering standards	produce	rule	draft
 dod software security requirements	sustain	rule	draft
 dod systems development	produce	rule	draft
 dod test and evaluation	check	rule	draft
 dod test programs experience	check	rule	draft
-dod top secret sci security clearance	sustain	rule	draft
-dod top secret security clearance	sustain	rule	draft
-dod top secret/sci security clearance	sustain	rule	draft
-dod topsecret security clearance	sustain	rule	draft
-dod ts security clearance	sustain	rule	draft
-dod ts/sci personal security clearance	sustain	rule	draft
-dod ts/sci security clearance	sustain	rule	draft
 dodaffiliated qa inspection practices	check	rule	draft
 dodi 8570.1m compliance at iat level i	check	rule	draft
 dodi 8570.1m iat level ii (security+ )	sustain	rule	draft
 dodstandard architecture	plan	rule	draft
 doe methodologies (design of experiments)	plan	rule	draft
 doe order 414.1d quality assurance	check	rule	draft
-doe qlevel security clearance	sustain	rule	draft
-doe security clearance	sustain	rule	draft
 doh compliance	check	rule	draft
 doh compliance standards	check	rule	draft
 doi maintenance	sustain	rule	draft
@@ -15655,11 +15593,8 @@ elevator maintenance	sustain	rule	draft
 eliciting requirements	understand	rule	draft
 eligibility assessment	understand	rule	draft
 eligibility assessments	understand	rule	draft
-eligibility for security clearance	sustain	rule	draft
-eligibility for us personnel security clearance	sustain	rule	draft
 eligibility requirements	understand	rule	draft
 eligibility requirements and systems	understand	rule	draft
-eligibility to establish and maintain a department of defense secret security clearance	sustain	rule	draft
 eligibility verification	check	rule	draft
 elimination/reconciliation	check	rule	draft
 elt/etl frameworks	produce	rule	draft
@@ -16494,7 +16429,6 @@ equivalent accounting and bookkeeping experience	produce	rule	draft
 er case management	coordinate	rule	draft
 er diagrams	understand	rule	draft
 er triage	understand	rule	draft
-erailsafe security clearance	sustain	rule	draft
 erection plans	plan	rule	draft
 ergonomic analysis	understand	rule	draft
 ergonomic assessment	understand	rule	draft
@@ -18204,7 +18138,6 @@ federal financial legal requirement compliance	check	rule	draft
 federal financial reporting requirements	understand	rule	draft
 federal government business development	produce	rule	draft
 federal government construction processes	produce	rule	draft
-federal government security clearance	sustain	rule	draft
 federal grant assurance requirements	understand	rule	draft
 federal grant funds reconciliation	check	rule	draft
 federal grants and grant requirements	understand	rule	draft
@@ -18230,8 +18163,6 @@ federal requirements	understand	rule	draft
 federal requirements adherence	understand	rule	draft
 federal requirements compliance	check	rule	draft
 federal research compliance regulations	check	rule	draft
-federal security clearance	sustain	rule	draft
-federal security clearance (if required)	sustain	rule	draft
 federal security screening	sustain	rule	draft
 federal standards compliance	check	rule	draft
 federal state and local approvals coordination	coordinate	rule	draft
@@ -18443,7 +18374,6 @@ final fee analysis	understand	rule	draft
 final plans	plan	rule	draft
 final project documentation	produce	rule	draft
 final reporting	produce	rule	draft
-final secret security clearance	sustain	rule	draft
 final test reports	check	rule	draft
 final testing	check	rule	draft
 finance & strategy	plan	rule	draft
@@ -19313,9 +19243,7 @@ full month end close experience	sustain	rule	draft
 full patient assessment	understand	rule	draft
 full project management life cycles	coordinate	rule	draft
 full range of body motion including handling and lifting patients manual and finger dexterity and eyehand coordination	coordinate	rule	draft
-full scope (fs) polygraph	plan	rule	draft
 full scope of nursing expertise/knowledge	plan	rule	draft
-full scope polygraph	plan	rule	draft
 full scope project management	plan	rule	draft
 full software development life cycle	produce	rule	draft
 full software development life cycle (sdlc)	produce	rule	draft
@@ -19990,8 +19918,6 @@ government reporting requirements	understand	rule	draft
 government reporting requirements compliance	check	rule	draft
 government reporting surveys	produce	rule	draft
 government requirements	understand	rule	draft
-government security check clearance	sustain	rule	draft
-government security clearance	sustain	rule	draft
 government security investigation	sustain	rule	draft
 government security policies	sustain	rule	draft
 government services administration (gsa) verification	check	rule	draft
@@ -21289,7 +21215,6 @@ iac automation	produce	rule	draft
 iadl assessment	understand	rule	draft
 iar development environment	produce	rule	draft
 iatf16949 compliance	check	rule	draft
-iaw nispom security clearance	sustain	rule	draft
 ibm cognos analytics	understand	rule	draft
 ibm cognos bi/analytics	understand	rule	draft
 ibm cognos tm1 planning software	plan	rule	draft
@@ -22102,7 +22027,6 @@ inhouse leadership development	coordinate	rule	draft
 inhouse mentoring	coordinate	rule	draft
 inhouse test floors	check	rule	draft
 inhouse testing	check	rule	draft
-initial & ongoing security clearance req	sustain	rule	draft
 initial analysis	understand	rule	draft
 initial and comprehensive assessments	understand	rule	draft
 initial and focused assessment	understand	rule	draft
@@ -22545,7 +22469,6 @@ intergenerational scenariobased climate planning	plan	rule	draft
 interim and annual audits	check	rule	draft
 interim and annual financial statements review	produce	rule	draft
 interim and year end audit	check	rule	draft
-interim and/or final security clearance	sustain	rule	draft
 interim audit requests	check	rule	draft
 interim audits	check	rule	draft
 interim care plan	plan	rule	draft
@@ -22555,7 +22478,6 @@ interim healthcare leadership	coordinate	rule	draft
 interim leadership	coordinate	rule	draft
 interim leadership positions	coordinate	rule	draft
 interim monitoring	sustain	rule	draft
-interim secret level security clearance	sustain	rule	draft
 interim testing	check	rule	draft
 interior architectural design	plan	rule	draft
 interior architecture	plan	rule	draft
@@ -23186,7 +23108,6 @@ it regulatory compliance	check	rule	draft
 it requirements	understand	rule	draft
 it security	sustain	rule	draft
 it security architecture	sustain	rule	draft
-it security clearance	sustain	rule	draft
 it software development	produce	rule	draft
 it software engineering	produce	rule	draft
 it solution implementation	produce	rule	draft
@@ -23217,8 +23138,6 @@ iteration planning	plan	rule	draft
 iterative and incremental development	produce	rule	draft
 iterative development	produce	rule	draft
 iterative development cycles	produce	rule	draft
-itii security clearance	sustain	rule	draft
-itiii security clearance	sustain	rule	draft
 itp (inspection and test plan)	check	rule	draft
 its and traffic design experience	plan	rule	draft
 its architecture	plan	rule	draft
@@ -23936,7 +23855,6 @@ kpis planning	plan	rule	draft
 krono's payroll system	produce	rule	draft
 ksph data entry	produce	rule	draft
 kubernetes operator development	produce	rule	draft
-l or q level security clearance	sustain	rule	draft
 l&d competency assessment	understand	rule	draft
 l&d/clinicperinatal/ob triage/obgyn high risk	understand	rule	draft
 l+g 1132 meter programming	produce	rule	draft
@@ -25089,7 +25007,6 @@ maine state board of nursing authorization to test (att) letter	check	rule	draft
 mainframe development	produce	rule	draft
 mainframe development tools	produce	rule	draft
 mainframe programming	produce	rule	draft
-maintain active top secret/sci security clearance	sustain	rule	draft
 maintain an uptodate set of project plans and specifications as required	plan	rule	draft
 maintain and prepare all documentation relative to delays changes in work conditions schedules etc	produce	rule	draft
 maintain compliance with clia osha safety and risk management	check	rule	draft
@@ -27756,7 +27673,6 @@ must have experience troubleshooting to component level preventative maintenance
 must maintain all certifications educational requirements licensing etc. for this position	understand	rule	draft
 must meet all federal state and local requirements	understand	rule	draft
 must meet one of the requirements to qualify	understand	rule	draft
-must obtain and maintain security clearance with the client/facility	sustain	rule	draft
 must pass screening requirements (testing medical criminal)	check	rule	draft
 must understand principles and practices of managing facility design	plan	rule	draft
 mutation testing	check	rule	draft
@@ -27774,8 +27690,6 @@ n95 respirator requirements compliance	check	rule	draft
 n95 respiratory testing	check	rule	draft
 nabcep pv installation professional status	produce	rule	draft
 nac delegation	coordinate	rule	draft
-naci security clearance	sustain	rule	draft
-naclc security clearance	sustain	rule	draft
 nadaac ethical practice compliance	check	rule	draft
 naic model audit rule	check	rule	draft
 naic reporting	produce	rule	draft
@@ -27818,7 +27732,6 @@ national perinatal patient safety bundles	sustain	rule	draft
 national plan and provider enumeration system (nppes)	plan	rule	draft
 national quality strategy	plan	rule	draft
 national security	sustain	rule	draft
-national security clearance	sustain	rule	draft
 national security concepts	sustain	rule	draft
 national security government projects experience	sustain	rule	draft
 national security solutions	sustain	rule	draft
@@ -28157,7 +28070,6 @@ nicu pharmacology test	check	rule	draft
 nifi automation	produce	rule	draft
 nifisupported scripting languages	produce	rule	draft
 nihon koden monitoring	sustain	rule	draft
-nispom security clearance	sustain	rule	draft
 nist 800171 compliance	check	rule	draft
 nist compliance	check	rule	draft
 nist sp 80053 security	sustain	rule	draft
@@ -35258,8 +35170,6 @@ public space planning	plan	rule	draft
 public stakeholder interactions	coordinate	rule	draft
 public transportation project management	coordinate	rule	draft
 public trust background security investigation	sustain	rule	draft
-public trust or secret security clearance	sustain	rule	draft
-public trust security clearance	sustain	rule	draft
 public utilities installation	produce	rule	draft
 public utility coordination	coordinate	rule	draft
 public works construction	produce	rule	draft
@@ -36314,7 +36224,6 @@ reevaluation and revision of plan of care	plan	rule	draft
 reference architecture	plan	rule	draft
 reference verification	check	rule	draft
 references (professional supervisor)	coordinate	rule	draft
-references and social security clearance within a year	sustain	rule	draft
 references: two recent professional supervisor references	coordinate	rule	draft
 referral and specialty appointment scheduling	plan	rule	draft
 referral and test tracking	check	rule	draft
@@ -38901,17 +38810,6 @@ secondary assessments	understand	rule	draft
 secondary diagnosis	understand	rule	draft
 secondary research	understand	rule	draft
 secquality financial statements	produce	rule	draft
-secret dod security clearance	sustain	rule	draft
-secret federal security clearance	sustain	rule	draft
-secret level dod security clearance	sustain	rule	draft
-secret level security clearance	sustain	rule	draft
-secret or top secret security clearance	sustain	rule	draft
-secret or top secret/sci security clearance	sustain	rule	draft
-secret security clearance	sustain	rule	draft
-secret security clearance with sci eligibility	sustain	rule	draft
-secret u.s. government issued security clearance	sustain	rule	draft
-secret u.s. government security clearance	sustain	rule	draft
-secretlevel security clearance	sustain	rule	draft
 section 125 cafeteria plan	plan	rule	draft
 section 125 plan	plan	rule	draft
 section 3 compliance	check	rule	draft
@@ -39004,21 +38902,7 @@ security cage buildouts	sustain	rule	draft
 security card	sustain	rule	draft
 security certifications	sustain	rule	draft
 security check	sustain	rule	draft
-security clearance	sustain	rule	draft
-security clearance (csil and tdf access)	sustain	rule	draft
-security clearance (minimum)	sustain	rule	draft
-security clearance (secret level u.s. dod)	sustain	rule	draft
-security clearance (secret)	sustain	rule	draft
-security clearance (top secret)	sustain	rule	draft
-security clearance (ts/sci)	sustain	rule	draft
-security clearance eligibility	sustain	rule	draft
 security clearance management	sustain	rule	draft
-security clearance requirements	sustain	rule	draft
-security clearance ts/sci with polygraph	sustain	rule	draft
-security clearance u.s. government	sustain	rule	draft
-security clearance us government top secret / sci	sustain	rule	draft
-security clearance: current ts / sci	sustain	rule	draft
-security clearance: u.s. citizen active secret or topsecret clearance required sci eligibility clearance desired	sustain	rule	draft
 security code review	check	rule	draft
 security coding standards	sustain	rule	draft
 security compliance	check	rule	draft
@@ -44535,32 +44419,8 @@ tools scheduling	plan	rule	draft
 tools to test software applications/systems	check	rule	draft
 top center directives implementation	produce	rule	draft
 top ratings in patient safety	sustain	rule	draft
-top secret (ts) / sci federal security clearance	sustain	rule	draft
-top secret (ts) security clearance	sustain	rule	draft
-top secret (ts) security clearance (with sci and sap eligibility)	sustain	rule	draft
-top secret / sci u.s. government security clearance	sustain	rule	draft
-top secret / sci u.s. government security clearance with a favorable polygraph	sustain	rule	draft
-top secret dod security clearance	sustain	rule	draft
-top secret federal security clearance	sustain	rule	draft
-top secret sci security clearance	sustain	rule	draft
-top secret security clearance	sustain	rule	draft
-top secret security clearance (u.s. government)	sustain	rule	draft
-top secret security clearance with ssbi	sustain	rule	draft
-top secret u.s. government issued security clearance	sustain	rule	draft
-top secret u.s. government security clearance	sustain	rule	draft
-top secret us government security clearance	sustain	rule	draft
-top secret us security clearance	sustain	rule	draft
-top secret with sci eligibility u.s. security clearance	sustain	rule	draft
-top secret+ security clearance	sustain	rule	draft
-top secret/sci (ts/sci) security clearance	sustain	rule	draft
-top secret/sci security clearance	sustain	rule	draft
-top security clearance	sustain	rule	draft
-top security/sci with polyclearance	sustain	rule	draft
 topical medication administration	produce	rule	draft
 topquality patient care	produce	rule	draft
-topsecret security clearance	sustain	rule	draft
-topsecret u.s. government security clearance	sustain	rule	draft
-topsecret us security clearance	sustain	rule	draft
 torque tests	check	rule	draft
 total body systems assessment	understand	rule	draft
 total nursing care	produce	rule	draft
@@ -45160,21 +45020,6 @@ trust tax preparation	produce	rule	draft
 truth & reconciliation calls to action	check	rule	draft
 truth & reconciliation commission's 94 calls to action (2015)	check	rule	draft
 truven health analytics top 100 hospital	understand	rule	draft
-ts sci security clearance	sustain	rule	draft
-ts security clearance	sustain	rule	draft
-ts/sci clearance with full scope polygraph	plan	rule	draft
-ts/sci dod security clearance	sustain	rule	draft
-ts/sci fs poly security clearance	sustain	rule	draft
-ts/sci full scope polly (fsp) security clearance	sustain	rule	draft
-ts/sci full scope polly (fsp) u.s. government issued security clearance	sustain	rule	draft
-ts/sci full scope polly (fsp) u.s. government security clearance	sustain	rule	draft
-ts/sci full scope poly	plan	rule	draft
-ts/sci security clearance	sustain	rule	draft
-ts/sci u.s. government issued security clearance	sustain	rule	draft
-ts/sci w/ full scope polygraph security clearance	sustain	rule	draft
-ts/sci with ci poly or full scope poly	plan	rule	draft
-ts/sci with full scope polygraph	plan	rule	draft
-ts/sci with polygraph security clearance	sustain	rule	draft
 tsa stakeholder coordination	coordinate	rule	draft
 tsca requirements	understand	rule	draft
 tsql programming	produce	rule	draft
@@ -45265,29 +45110,14 @@ typing (40 wpm 98% accuracy)	check	rule	draft
 typing test	check	rule	draft
 typing: 40 wpm 98% accuracy	check	rule	draft
 u.s. air force test processes	check	rule	draft
-u.s. citizenship and dod confidential security clearance	sustain	rule	draft
-u.s. department of defense security clearance	sustain	rule	draft
 u.s. department of housing and urban development regulations	produce	rule	draft
 u.s. dept. of health and human services office of inspector general (oig) verification	check	rule	draft
 u.s. dept. of health and human services oig verification	check	rule	draft
 u.s. design codes	plan	rule	draft
-u.s. dod secret security clearance	sustain	rule	draft
-u.s. doe qlevel security clearance	sustain	rule	draft
 u.s. employment and eligibility requirements	understand	rule	draft
 u.s. gaap reporting	produce	rule	draft
 u.s. government construction	produce	rule	draft
-u.s. government issued secret security clearance	sustain	rule	draft
-u.s. government issued security clearance	sustain	rule	draft
-u.s. government security clearance	sustain	rule	draft
-u.s. government security clearance (secret level)	sustain	rule	draft
 u.s. government security investigation	sustain	rule	draft
-u.s. public trust security clearance	sustain	rule	draft
-u.s. secret level security clearance	sustain	rule	draft
-u.s. secret security clearance	sustain	rule	draft
-u.s. security clearance	sustain	rule	draft
-u.s. top secret security clearance	sustain	rule	draft
-u.s. ts security clearance	sustain	rule	draft
-u.s. ts/sci security clearance	sustain	rule	draft
 uas assessment guidelines	understand	rule	draft
 uas assessment/documentation	understand	rule	draft
 uas assessments	understand	rule	draft
@@ -45339,7 +45169,6 @@ unbounded leadership opportunities	coordinate	rule	draft
 uncertainty quantification/estimation	plan	rule	draft
 unclaimed property audits	check	rule	draft
 unclaimed property reporting	produce	rule	draft
-unclassified security clearance	sustain	rule	draft
 under normal supervision	coordinate	rule	draft
 underground construction	produce	rule	draft
 underground pipeline estimating	plan	rule	draft
@@ -45555,8 +45384,6 @@ unitbased inservice planning	plan	rule	draft
 unitbased inservices planning and conducting	plan	rule	draft
 unitbased research	understand	rule	draft
 unitbased research projects	understand	rule	draft
-united states secret security clearance	sustain	rule	draft
-united states security clearance	sustain	rule	draft
 unitlevel supervision	coordinate	rule	draft
 unitspecific audits and checklists	check	rule	draft
 unitspecific care requirements	understand	rule	draft
@@ -45636,17 +45463,9 @@ us & international regulatory requirements	understand	rule	draft
 us and global cgmp requirements	understand	rule	draft
 us army corps of engineers construction quality management for contractors	produce	rule	draft
 us audit	check	rule	draft
-us citizen with security clearance	sustain	rule	draft
-us citizenship and ability to obtain and maintain a security clearance	sustain	rule	draft
-us citizenship and secret security clearance	sustain	rule	draft
-us citizenship or ability to obtain a u.s. security clearance	sustain	rule	draft
 us clinical standards and compliance measures	check	rule	draft
-us department of defense (dod) security clearance	sustain	rule	draft
 us department of defense facility design & general infrastructure project management	plan	rule	draft
-us department of defense security clearance	sustain	rule	draft
 us dept of health and human services office of inspector general (oig) verification	check	rule	draft
-us dod secret security clearance	sustain	rule	draft
-us doe qlevel security clearance	sustain	rule	draft
 us employment requirements	understand	rule	draft
 us export control law compliance	check	rule	draft
 us fda requirements	understand	rule	draft
@@ -45657,16 +45476,12 @@ us gaap financial reporting	produce	rule	draft
 us gaap reporting	produce	rule	draft
 us government construction experience	produce	rule	draft
 us government interagency security committee (isc) standards	sustain	rule	draft
-us government security clearance	sustain	rule	draft
-us govt security clearance	sustain	rule	draft
 us international tax compliance forms	check	rule	draft
 us military development	produce	rule	draft
 us military experience at staff (battalion or higher) leadership positions	coordinate	rule	draft
 us oncology compliance program	check	rule	draft
 us oncology research inc. (usor)	understand	rule	draft
 us oncology research inc. (usor) standard operating procedures (sop)	understand	rule	draft
-us secret security clearance	sustain	rule	draft
-us security clearance	sustain	rule	draft
 us tax compliance	check	rule	draft
 us tax preparation	produce	rule	draft
 us tax reporting	produce	rule	draft
@@ -46613,7 +46428,6 @@ willingness to accept supervision and work well with others	coordinate	rule	draf
 willingness to be on call	sustain	rule	draft
 willingness to contribute towards fenway's efforts in becoming an antiracist organization and promoting a culture dedicated to ongoing development in service of humility equity diversity inclusion and belonging	produce	rule	draft
 willingness to learn new programming languages	produce	rule	draft
-willingness to obtain us security clearance	sustain	rule	draft
 willingness to provide inhome nursing care	produce	rule	draft
 willingness to stay updated on new treatments protocols and licensure requirements	understand	rule	draft
 willingness to supervise	coordinate	rule	draft
@@ -46728,7 +46542,6 @@ work assignment development	produce	rule	draft
 work assignment development and completion	produce	rule	draft
 work assignments development	produce	rule	draft
 work assignments planning organization and coordination	plan	rule	draft
-work authorization/security clearance	sustain	rule	draft
 work breakdown structure development	produce	rule	draft
 work breakdown structure development and maintenance	sustain	rule	draft
 work compliant with osha standards	sustain	rule	draft
