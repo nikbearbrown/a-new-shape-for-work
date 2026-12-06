@@ -37,6 +37,10 @@ def norm(v):
 AEI = ROOT / "source/anthropic-economic-index/labor-market-impacts/task_penetration.csv"
 
 
+AEI_TASKS = ROOT / "source/anthropic-economic-index/onet_task_statements.csv"
+PREDECESSORS = ROOT / "tags/predecessor-review.csv"
+
+
 def load_aei():
     """Anthropic Economic Index task coverage, keyed by lower-cased task text. Empty if not downloaded."""
     if not AEI.exists():
@@ -45,9 +49,29 @@ def load_aei():
     return {key(r["task"]): float(r["penetration"]) for r in csv.DictReader(open(AEI, encoding="utf-8"))}
 
 
+def load_aei_tasks():
+    """The O*NET task list Anthropic published, keyed by (occupation, Task ID). Used only for tasks whose O*NET 31.0
+    text has no score: the same occupation and Task ID may carry an older wording that does. Empty if not downloaded."""
+    if not AEI_TASKS.exists():
+        return {}
+    return {(r["O*NET-SOC Code"], r["Task ID"]): r["Task"] for r in csv.DictReader(open(AEI_TASKS, encoding="utf-8-sig"))}
+
+
+def load_predecessors():
+    """Replacement tasks a person reviewed: (occupation, new Task ID) -> predecessor Task ID, only where the reviewer
+    said yes. Used for the sensitivity check only, never for the headline."""
+    if not PREDECESSORS.exists():
+        return {}
+    return {(r["onet_soc"], r["task_id"]): r["predecessor_task_id"]
+            for r in csv.DictReader(open(PREDECESSORS, encoding="utf-8-sig"))
+            if r["decision"].strip().lower() == "yes"}
+
+
 def main():
     aei = load_aei()
     aei_key = lambda t: re.sub(r"\s+", " ", t.strip().lower())
+    aei_tasks = load_aei_tasks() if aei else {}
+    preds = load_predecessors() if aei_tasks else {}
     occ = {r["O*NET-SOC Code"]: r for r in tsv("Occupation Data.txt")}
     zones = {r["O*NET-SOC Code"]: int(r["Job Zone"]) for r in tsv("Job Zones.txt")}
     dwa = {r["dwa_id"]: r for r in csv.DictReader(open(ROOT / "tags/dwa-phase-tags.tsv"), delimiter="\t")}
@@ -87,7 +111,10 @@ def main():
             continue
         prof = {m: Counter() for m in ("ordinal", "occurrence", "flat")}
         cov = {m: Counter() for m in prof}          # weight that is both in a phase and covered by observed AI use
+        cov_sens = {m: Counter() for m in prof}     # the same, with reviewed predecessor scores filled in (sensitivity only)
+        unknown_w = Counter()                       # weight of tasks with no score at all, per effort model
         aei_missing = 0
+        status_n = Counter()
         unlinked, rows = 0, []
         for tid, t in rated.items():
             p = t["ft"]
@@ -101,17 +128,35 @@ def main():
                 unlinked += 1
                 continue
             n = sum(split.values())
-            pen = aei.get(aei_key(t["text"])) if aei else None
-            if aei and pen is None:
-                aei_missing += 1
+            # Score status: "text" = the task text has a score; "id" = no text match, but the same occupation and
+            # Task ID in Anthropic's task list has a scored (older) wording; "unknown" = no score either way.
+            # Unknown tasks add nothing to the headline (strict) coverage and are reported as a separate share.
+            pen, ps, sens = None, None, None
+            if aei:
+                pen = aei.get(aei_key(t["text"]))
+                ps = "text"
+                if pen is None:
+                    old = aei_tasks.get((soc, tid))
+                    pen = aei.get(aei_key(old)) if old else None
+                    ps = "id" if pen is not None else "unknown"
+                sens = pen
+                if pen is None:
+                    aei_missing += 1
+                    pred = preds.get((soc, tid))
+                    old = aei_tasks.get((soc, pred)) if pred else None
+                    sens = aei.get(aei_key(old)) if old else None
+                status_n[ps] += 1
             for m in prof:
+                if aei and pen is None:
+                    unknown_w[m] += w[m]
                 for ph, c in split.items():
                     prof[m][ph] += w[m] * c / n
                     cov[m][ph] += w[m] * c / n * (pen or 0)
+                    cov_sens[m][ph] += w[m] * c / n * (sens or 0)
             modal = max(range(7), key=lambda i: p[i])
             rows.append({"id": tid, "x": t["text"], "ty": t["type"][:1], "im": t["im"], "rt": round(rel * 100),
                          "mc": round(mean_cat, 2), "md": modal + 1, "ft": [round(v) for v in p],
-                         "ph": {k: round(v / n, 3) for k, v in split.items()}, "pen": pen,
+                         "ph": {k: round(v / n, 3) for k, v in split.items()}, "pen": pen, "ps": ps,
                          "dw": [[d, dwa[d]["dwa_name"], dwa[d]["phase"], dwa[d]["basis"]] for d in t["dwas"] if d in dwa]})
         gw = Counter()
         for g, im in gwa_im.get(soc, {}).items():
@@ -121,7 +166,10 @@ def main():
         out[soc] = {"title": occ[soc]["Title"], "zone": zones.get(soc), "n_tasks": len(rated), "unlinked": unlinked,
                     "profiles": {m: norm(v) for m, v in prof.items()}, "gwa": norm(gw), "tasks": rows,
                     "covered": {m: {p: round(cov[m][p] / (sum(prof[m].values()) or 1), 4) for p in PHASES} for m in prof},
-                    "aei_missing": aei_missing}
+                    "covered_sensitivity": {m: {p: round(cov_sens[m][p] / (sum(prof[m].values()) or 1), 4) for p in PHASES}
+                                            for m in prof},
+                    "unknown_share": {m: round(unknown_w[m] / (sum(prof[m].values()) or 1), 4) for m in prof},
+                    "aei_missing": aei_missing, "aei_status": dict(status_n)}
         if soc in FEATURED:
             review.append(f"\n## {soc} {occ[soc]['Title']}  ordinal={out[soc]['profiles']['ordinal']}")
             for t in sorted(rows, key=lambda t: -t["im"] * t["rt"]):
