@@ -29,4 +29,13 @@ if [ ! -f "$AEI" ]; then
     "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/labor_market_impacts/task_penetration.csv"
 fi
 shasum -a 256 "$AEI"
+
+# 3. Anthropic's published O*NET task list (occupation, Task ID, task text), 19,530 rows, used only to look up tasks
+#    whose O*NET 31.0 text has no score. sha256 82e4c418dc08475ef1263ad1e8c66ffa3357291370cd35ee1065ecea590597ec
+AEI_TASKS=source/anthropic-economic-index/onet_task_statements.csv
+if [ ! -f "$AEI_TASKS" ]; then
+  curl -sSL -o "$AEI_TASKS" \
+    "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/main/release_2025_03_27/onet_task_statements.csv"
+fi
+shasum -a 256 "$AEI_TASKS"
 ls -l source/onet-31.0 | head -20
