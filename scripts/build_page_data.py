@@ -16,10 +16,10 @@ def main():
         tasks = []
         for t in o["tasks"]:
             tasks.append([t["x"], t["ty"], t["im"], t["rt"], t["md"], t["mc"], t["ft"],
-                          [round(t["ph"].get(p, 0), 3) for p in PHASES], [dwa_ix[d[0]] for d in t["dw"]], t.get("pen")])
+                          [round(t["ph"].get(p, 0), 3) for p in PHASES], [dwa_ix[d[0]] for d in t["dw"]], t.get("pen"), t.get("ps")])
         occ.append({"soc": soc, "title": o["title"], "zone": o["zone"],
                     "p": {m: [o["profiles"][m][p] for p in PHASES] for m in o["profiles"]},
-                    "c": {m: [o["covered"][m][p] for p in PHASES] for m in o["covered"]}, "am": o["aei_missing"],
+                    "c": {m: [o["covered"][m][p] for p in PHASES] for m in o["covered"]}, "am": o["aei_missing"], "unknown_share": o.get("unknown_share"),
                     "tasks": tasks})
     dwas = [[r["dwa_name"], PHASES.index(r["phase"]), r["basis"]] for r in dwa_rows]
     out = ROOT / "page/data"

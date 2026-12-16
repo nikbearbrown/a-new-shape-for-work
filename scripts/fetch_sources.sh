@@ -21,12 +21,23 @@ if [ ! -f "source/onet-31.0/Task Ratings.txt" ]; then
   fi
 fi
 
-# 2. Anthropic Economic Index task coverage (data CC-BY), pinned to dataset commit 4e5f69f, 1,889,822 bytes,
-#    sha256 85bee872db1d55d3e9a7f4e89da5ae4a5d59aa8ec875d728fbf4b7d820984616
-AEI=source/anthropic-economic-index/labor-market-impacts/task_penetration.csv
-if [ ! -f "$AEI" ]; then
-  curl -sSL -o "$AEI" \
-    "https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/labor_market_impacts/task_penetration.csv"
-fi
-shasum -a 256 "$AEI"
-ls -l source/onet-31.0 | head -20
+fetch_verified() (
+  local target="$1" sha="$2" url="$3" tmp
+  if [[ -f "$target" ]]; then
+    printf '%s  %s\n' "$sha" "$target" | shasum -a 256 -c -
+    return
+  fi
+  tmp=$(mktemp "${target}.tmp.XXXXXX")
+  trap 'rm -f -- "$tmp"' EXIT
+  curl -fsSL -o "$tmp" "$url"
+  printf '%s  %s\n' "$sha" "$tmp" | shasum -a 256 -c -
+  mv -- "$tmp" "$target"
+)
+
+fetch_verified source/anthropic-economic-index/labor-market-impacts/task_penetration.csv \
+  85bee872db1d55d3e9a7f4e89da5ae4a5d59aa8ec875d728fbf4b7d820984616 \
+  https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/4e5f69fab13a9c3f7d0dcc31a6f893a9818738f6/labor_market_impacts/task_penetration.csv
+
+fetch_verified source/anthropic-economic-index/onet_task_statements.csv \
+  82e4c418dc08475ef1263ad1e8c66ffa3357291370cd35ee1065ecea590597ec \
+  https://huggingface.co/datasets/Anthropic/EconomicIndex/resolve/a797372f55ea74cb59c51367046c2a486b211e32/release_2025_03_27/onet_task_statements.csv

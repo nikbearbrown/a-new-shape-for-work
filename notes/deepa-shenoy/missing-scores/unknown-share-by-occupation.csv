@@ -1,0 +1,912 @@
+onet_soc,occupation,rated_tasks,scored_by_text,verified_zero_by_task_id,unknown,unknown_share_of_task_weight,ai_index_strict,ai_index_scored_part_only,ai_index_if_unknown_were_fully_used,reviewed_replacements_used,unknown_share_after_review,ai_index_sensitivity
+11-1011.00,Chief Executives,31,31,0,0,0.0,0.0817,0.0817,0.0817,0,0.0,0.0817
+11-1011.03,Chief Sustainability Officers,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-1021.00,General and Operations Managers,17,17,0,0,0.0,0.1168,0.1168,0.1168,0,0.0,0.1168
+11-2011.00,Advertising and Promotions Managers,30,30,0,0,0.0,0.1721,0.1721,0.1721,0,0.0,0.1721
+11-2021.00,Marketing Managers,20,20,0,0,0.0,0.284,0.284,0.284,0,0.0,0.284
+11-2022.00,Sales Managers,17,17,0,0,0.0,0.1002,0.1002,0.1002,0,0.0,0.1002
+11-2032.00,Public Relations Managers,20,20,0,0,0.0,0.1853,0.1853,0.1853,0,0.0,0.1853
+11-2033.00,Fundraising Managers,16,16,0,0,0.0,0.0822,0.0822,0.0822,0,0.0,0.0822
+11-3012.00,Administrative Services Managers,8,8,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3013.00,Facilities Managers,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3013.01,Security Managers,28,28,0,0,0.0,0.1851,0.1851,0.1851,0,0.0,0.1851
+11-3021.00,Computer and Information Systems Managers,17,17,0,0,0.0,0.1979,0.1979,0.1979,0,0.0,0.1979
+11-3031.00,Financial Managers,17,17,0,0,0.0,0.3003,0.3003,0.3003,0,0.0,0.3003
+11-3031.01,Treasurers and Controllers,22,22,0,0,0.0,0.0934,0.0934,0.0934,0,0.0,0.0934
+11-3031.03,Investment Fund Managers,20,20,0,0,0.0,0.581,0.581,0.581,0,0.0,0.581
+11-3051.00,Industrial Production Managers,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3051.01,Quality Control Systems Managers,27,27,0,0,0.0,0.0214,0.0214,0.0214,0,0.0,0.0214
+11-3051.02,Geothermal Production Managers,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3051.03,Biofuels Production Managers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3051.04,Biomass Power Plant Managers,19,19,0,0,0.0,0.0755,0.0755,0.0755,0,0.0,0.0755
+11-3051.06,Hydroelectric Production Managers,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3061.00,Purchasing Managers,18,18,0,0,0.0,0.216,0.216,0.216,0,0.0,0.216
+11-3071.00,"Transportation, Storage, and Distribution Managers",26,26,0,0,0.0,0.1679,0.1679,0.1679,0,0.0,0.1679
+11-3071.04,Supply Chain Managers,30,30,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3111.00,Compensation and Benefits Managers,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3121.00,Human Resources Managers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-3131.00,Training and Development Managers,12,12,0,0,0.0,0.3939,0.3939,0.3939,0,0.0,0.3939
+11-9013.00,"Farmers, Ranchers, and Other Agricultural Managers",20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-9021.00,Construction Managers,25,25,0,0,0.0,0.0858,0.0858,0.0858,0,0.0,0.0858
+11-9031.00,"Education and Childcare Administrators, Preschool and Daycare",17,17,0,0,0.0,0.1289,0.1289,0.1289,0,0.0,0.1289
+11-9032.00,"Education Administrators, Kindergarten through Secondary",32,32,0,0,0.0,0.0604,0.0604,0.0604,0,0.0,0.0604
+11-9033.00,"Education Administrators, Postsecondary",27,27,0,0,0.0,0.0614,0.0614,0.0614,0,0.0,0.0614
+11-9041.00,Architectural and Engineering Managers,19,19,0,0,0.0,0.0424,0.0424,0.0424,0,0.0,0.0424
+11-9041.01,Biofuels/Biodiesel Technology and Product Development Managers,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-9051.00,Food Service Managers,28,28,0,0,0.0,0.0476,0.0476,0.0476,0,0.0,0.0476
+11-9071.00,Gambling Managers,19,19,0,0,0.0,0.0584,0.0584,0.0584,0,0.0,0.0584
+11-9072.00,"Entertainment and Recreation Managers, Except Gambling",17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-9081.00,Lodging Managers,24,24,0,0,0.0,0.1302,0.1302,0.1302,0,0.0,0.1302
+11-9111.00,Medical and Health Services Managers,18,18,0,0,0.0,0.0766,0.0766,0.0766,0,0.0,0.0766
+11-9121.00,Natural Sciences Managers,16,16,0,0,0.0,0.1632,0.1632,0.1632,0,0.0,0.1632
+11-9121.01,Clinical Research Coordinators,33,33,0,0,0.0,0.0312,0.0312,0.0312,0,0.0,0.0312
+11-9121.02,Water Resource Specialists,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-9131.00,Postmasters and Mail Superintendents,13,13,0,0,0.0,0.1099,0.1099,0.1099,0,0.0,0.1099
+11-9141.00,"Property, Real Estate, and Community Association Managers",26,26,0,0,0.0,0.1156,0.1156,0.1156,0,0.0,0.1156
+11-9151.00,Social and Community Service Managers,16,16,0,0,0.0,0.1887,0.1887,0.1887,0,0.0,0.1887
+11-9161.00,Emergency Management Directors,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-9171.00,Funeral Home Managers,23,22,0,1,0.0579,0.0463,0.0491,0.1042,0,0.058,0.0463
+11-9179.01,Fitness and Wellness Coordinators,24,24,0,0,0.0,0.0756,0.0756,0.0756,0,0.0,0.0756
+11-9179.02,Spa Managers,21,21,0,0,0.0,0.2306,0.2306,0.2306,0,0.0,0.2306
+11-9199.01,Regulatory Affairs Managers,27,27,0,0,0.0,0.1778,0.1778,0.1778,0,0.0,0.1778
+11-9199.02,Compliance Managers,29,29,0,0,0.0,0.0807,0.0807,0.0807,0,0.0,0.0807
+11-9199.08,Loss Prevention Managers,27,27,0,0,0.0,0.0402,0.0402,0.0402,0,0.0,0.0402
+11-9199.09,Wind Energy Operations Managers,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+11-9199.10,Wind Energy Development Managers,15,15,0,0,0.0,0.0537,0.0537,0.0537,0,0.0,0.0537
+11-9199.11,Brownfield Redevelopment Specialists and Site Managers,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-1011.00,"Agents and Business Managers of Artists, Performers, and Athletes",14,14,0,0,0.0,0.1762,0.1762,0.1762,0,0.0,0.1762
+13-1021.00,"Buyers and Purchasing Agents, Farm Products",9,9,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-1022.00,"Wholesale and Retail Buyers, Except Farm Products",16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-1023.00,"Purchasing Agents, Except Wholesale, Retail, and Farm Products",19,19,0,0,0.0,0.2402,0.2402,0.2402,0,0.0,0.2402
+13-1031.00,"Claims Adjusters, Examiners, and Investigators",27,27,0,0,0.0,0.0804,0.0804,0.0804,0,0.0,0.0804
+13-1032.00,"Insurance Appraisers, Auto Damage",7,7,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-1041.00,Compliance Officers,12,12,0,0,0.0,0.2647,0.2647,0.2647,0,0.0,0.2647
+13-1041.01,Environmental Compliance Inspectors,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-1041.03,Equal Opportunity Representatives and Officers,18,18,0,0,0.0,0.1162,0.1162,0.1162,0,0.0,0.1162
+13-1041.04,Government Property Inspectors and Investigators,13,13,0,0,0.0,0.1594,0.1594,0.1594,0,0.0,0.1594
+13-1041.06,Coroners,20,20,0,0,0.0,0.0456,0.0456,0.0456,0,0.0,0.0456
+13-1041.07,Regulatory Affairs Specialists,30,29,0,1,0.0453,0.0836,0.0876,0.1289,0,0.0453,0.0836
+13-1041.08,Customs Brokers,23,23,0,0,0.0,0.1796,0.1796,0.1796,0,0.0,0.1796
+13-1051.00,Cost Estimators,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-1071.00,Human Resources Specialists,26,26,0,0,0.0,0.3515,0.3515,0.3515,0,0.0,0.3515
+13-1074.00,Farm Labor Contractors,7,7,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-1075.00,Labor Relations Specialists,28,28,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-1081.00,Logisticians,22,22,0,0,0.0,0.1007,0.1007,0.1007,0,0.0,0.1007
+13-1081.01,Logistics Engineers,30,30,0,0,0.0,0.1638,0.1638,0.1638,0,0.0,0.1638
+13-1081.02,Logistics Analysts,31,31,0,0,0.0,0.1229,0.1229,0.1229,0,0.0,0.1229
+13-1082.00,Project Management Specialists,20,20,0,0,0.0,0.0976,0.0976,0.0976,0,0.0,0.0976
+13-1111.00,Management Analysts,11,11,0,0,0.0,0.2078,0.2078,0.2078,0,0.0,0.2078
+13-1121.00,"Meeting, Convention, and Event Planners",21,21,0,0,0.0,0.1102,0.1102,0.1102,0,0.0,0.1102
+13-1131.00,Fundraisers,28,28,0,0,0.0,0.0375,0.0375,0.0375,0,0.0,0.0375
+13-1141.00,"Compensation, Benefits, and Job Analysis Specialists",22,21,0,1,0.0583,0.0416,0.0442,0.0999,0,0.0581,0.0416
+13-1151.00,Training and Development Specialists,20,20,0,0,0.0,0.2195,0.2195,0.2195,0,0.0,0.2195
+13-1161.00,Market Research Analysts and Marketing Specialists,13,13,0,0,0.0,0.6589,0.6589,0.6589,0,0.0,0.6589
+13-1161.01,Search Marketing Strategists,36,36,0,0,0.0,0.4874,0.4874,0.4874,0,0.0,0.4874
+13-1199.04,Business Continuity Planners,21,21,0,0,0.0,0.1153,0.1153,0.1153,0,0.0,0.1153
+13-1199.05,Sustainability Specialists,14,14,0,0,0.0,0.043,0.043,0.043,0,0.0,0.043
+13-1199.06,Online Merchants,34,34,0,0,0.0,0.412,0.412,0.412,0,0.0,0.412
+13-1199.07,Security Management Specialists,23,23,0,0,0.0,0.1639,0.1639,0.1639,0,0.0,0.1639
+13-2011.00,Accountants and Auditors,30,30,0,0,0.0,0.2224,0.2224,0.2224,0,0.0,0.2224
+13-2022.00,Appraisers of Personal and Business Property,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+13-2023.00,Appraisers and Assessors of Real Estate,28,28,0,0,0.0,0.2245,0.2245,0.2245,0,0.0,0.2245
+13-2031.00,Budget Analysts,13,13,0,0,0.0,0.068,0.068,0.068,0,0.0,0.068
+13-2041.00,Credit Analysts,11,11,0,0,0.0,0.1553,0.1553,0.1553,0,0.0,0.1553
+13-2052.00,Personal Financial Advisors,21,21,0,0,0.0,0.3519,0.3519,0.3519,0,0.0,0.3519
+13-2053.00,Insurance Underwriters,7,7,0,0,0.0,0.1461,0.1461,0.1461,0,0.0,0.1461
+13-2061.00,Financial Examiners,17,17,0,0,0.0,0.0438,0.0438,0.0438,0,0.0,0.0438
+13-2071.00,Credit Counselors,23,23,0,0,0.0,0.2157,0.2157,0.2157,0,0.0,0.2157
+13-2072.00,Loan Officers,17,17,0,0,0.0,0.1999,0.1999,0.1999,0,0.0,0.1999
+13-2081.00,"Tax Examiners and Collectors, and Revenue Agents",21,21,0,0,0.0,0.031,0.031,0.031,0,0.0,0.031
+13-2082.00,Tax Preparers,12,12,0,0,0.0,0.2394,0.2394,0.2394,0,0.0,0.2394
+13-2099.01,Financial Quantitative Analysts,21,21,0,0,0.0,0.4109,0.4109,0.4109,0,0.0,0.4109
+13-2099.04,"Fraud Examiners, Investigators and Analysts",23,23,0,0,0.0,0.0935,0.0935,0.0935,0,0.0,0.0935
+15-1211.00,Computer Systems Analysts,22,21,0,1,0.0367,0.4002,0.4154,0.4369,0,0.0369,0.4002
+15-1211.01,Health Informatics Specialists,17,17,0,0,0.0,0.1532,0.1532,0.1532,0,0.0,0.1532
+15-1212.00,Information Security Analysts,11,11,0,0,0.0,0.4041,0.4041,0.4041,0,0.0,0.4041
+15-1221.00,Computer and Information Research Scientists,15,15,0,0,0.0,0.3654,0.3654,0.3654,0,0.0,0.3654
+15-1231.00,Computer Network Support Specialists,26,26,0,0,0.0,0.2755,0.2755,0.2755,0,0.0,0.2755
+15-1232.00,Computer User Support Specialists,16,16,0,0,0.0,0.358,0.358,0.358,0,0.0,0.358
+15-1241.00,Computer Network Architects,33,33,0,0,0.0,0.2131,0.2131,0.2131,0,0.0,0.2131
+15-1241.01,Telecommunications Engineering Specialists,26,26,0,0,0.0,0.2103,0.2103,0.2103,0,0.0,0.2103
+15-1242.00,Database Administrators,18,16,0,2,0.0815,0.3662,0.3987,0.4477,0,0.0813,0.3662
+15-1243.00,Database Architects,25,24,0,1,0.0255,0.4547,0.4666,0.4802,0,0.0254,0.4547
+15-1243.01,Data Warehousing Specialists,18,18,0,0,0.0,0.6999,0.6999,0.6999,0,0.0,0.6999
+15-1244.00,Network and Computer Systems Administrators,20,20,0,0,0.0,0.2647,0.2647,0.2647,0,0.0,0.2647
+15-1251.00,Computer Programmers,17,17,0,0,0.0,0.6246,0.6246,0.6246,0,0.0,0.6246
+15-1252.00,Software Developers,17,17,0,0,0.0,0.3479,0.3479,0.3479,0,0.0,0.3479
+15-1253.00,Software Quality Assurance Analysts and Testers,27,27,0,0,0.0,0.351,0.351,0.351,0,0.0,0.351
+15-1254.00,Web Developers,27,27,0,0,0.0,0.4414,0.4414,0.4414,0,0.0,0.4414
+15-1255.00,Web and Digital Interface Designers,30,30,0,0,0.0,0.3734,0.3734,0.3734,0,0.0,0.3734
+15-1255.01,Video Game Designers,24,24,0,0,0.0,0.0958,0.0958,0.0958,0,0.0,0.0958
+15-1299.01,Web Administrators,35,35,0,0,0.0,0.3096,0.3096,0.3096,0,0.0,0.3096
+15-1299.02,Geographic Information Systems Technologists and Technicians,29,29,0,0,0.0,0.2008,0.2008,0.2008,0,0.0,0.2008
+15-1299.03,Document Management Specialists,23,23,0,0,0.0,0.2715,0.2715,0.2715,0,0.0,0.2715
+15-1299.04,Penetration Testers,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+15-1299.05,Information Security Engineers,20,20,0,0,0.0,0.0337,0.0337,0.0337,0,0.0,0.0337
+15-1299.06,Digital Forensics Analysts,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+15-1299.07,Blockchain Engineers,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+15-1299.08,Computer Systems Engineers/Architects,28,28,0,0,0.0,0.2846,0.2846,0.2846,0,0.0,0.2846
+15-1299.09,Information Technology Project Managers,21,21,0,0,0.0,0.2619,0.2619,0.2619,0,0.0,0.2619
+15-2011.00,Actuaries,15,14,0,1,0.1363,0.0808,0.0936,0.2171,1,0.0,0.0808
+15-2021.00,Mathematicians,12,11,0,1,0.1109,0.3438,0.3867,0.4547,0,0.1109,0.3438
+15-2031.00,Operations Research Analysts,17,16,0,1,0.0463,0.2826,0.2963,0.3289,0,0.0464,0.2826
+15-2041.00,Statisticians,19,19,0,0,0.0,0.2721,0.2721,0.2721,0,0.0,0.2721
+15-2041.01,Biostatisticians,25,25,0,0,0.0,0.1376,0.1376,0.1376,0,0.0,0.1376
+15-2051.00,Data Scientists,16,16,0,0,0.0,0.0493,0.0493,0.0493,0,0.0,0.0493
+15-2051.01,Business Intelligence Analysts,17,17,0,0,0.0,0.57,0.57,0.57,0,0.0,0.57
+15-2051.02,Clinical Data Managers,21,21,0,0,0.0,0.2802,0.2802,0.2802,0,0.0,0.2802
+15-2099.01,Bioinformatics Technicians,19,19,0,0,0.0,0.4375,0.4375,0.4375,0,0.0,0.4375
+17-1011.00,"Architects, Except Landscape and Naval",25,24,0,1,0.0252,0.0947,0.0971,0.1199,0,0.0253,0.0947
+17-1012.00,Landscape Architects,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-1021.00,Cartographers and Photogrammetrists,14,14,0,0,0.0,0.1004,0.1004,0.1004,0,0.0,0.1004
+17-1022.00,Surveyors,24,24,0,0,0.0,0.0028,0.0028,0.0028,0,0.0,0.0028
+17-1022.01,Geodetic Surveyors,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2011.00,Aerospace Engineers,14,14,0,0,0.0,0.0724,0.0724,0.0724,0,0.0,0.0724
+17-2021.00,Agricultural Engineers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2031.00,Bioengineers and Biomedical Engineers,30,30,0,0,0.0,0.1467,0.1467,0.1467,0,0.0,0.1467
+17-2041.00,Chemical Engineers,14,13,0,1,0.0533,0.0,0.0,0.0533,0,0.0533,0.0
+17-2051.00,Civil Engineers,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2051.01,Transportation Engineers,26,26,0,0,0.0,0.0398,0.0398,0.0398,0,0.0,0.0398
+17-2051.02,Water/Wastewater Engineers,28,28,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2061.00,Computer Hardware Engineers,18,18,0,0,0.0,0.184,0.184,0.184,0,0.0,0.184
+17-2071.00,Electrical Engineers,22,21,0,1,0.0351,0.1199,0.1243,0.155,0,0.0352,0.1199
+17-2072.00,"Electronics Engineers, Except Computer",20,20,0,0,0.0,0.1989,0.1989,0.1989,0,0.0,0.1989
+17-2072.01,Radio Frequency Identification Device Specialists,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2081.00,Environmental Engineers,29,28,0,1,0.0206,0.032,0.0327,0.0526,0,0.0207,0.032
+17-2111.00,"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors",25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2111.02,Fire-Prevention and Protection Engineers,14,13,0,1,0.1113,0.0,0.0,0.1113,0,0.1112,0.0
+17-2112.00,Industrial Engineers,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2112.01,Human Factors Engineers and Ergonomists,26,26,0,0,0.0,0.0347,0.0347,0.0347,0,0.0,0.0347
+17-2112.02,Validation Engineers,21,21,0,0,0.0,0.0534,0.0534,0.0534,0,0.0,0.0534
+17-2112.03,Manufacturing Engineers,24,24,0,0,0.0,0.0493,0.0493,0.0493,0,0.0,0.0493
+17-2121.00,Marine Engineers and Naval Architects,30,30,0,0,0.0,0.0532,0.0532,0.0532,0,0.0,0.0532
+17-2131.00,Materials Engineers,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2141.00,Mechanical Engineers,28,28,0,0,0.0,0.1712,0.1712,0.1712,0,0.0,0.1712
+17-2141.01,Fuel Cell Engineers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2141.02,Automotive Engineers,25,25,0,0,0.0,0.1003,0.1003,0.1003,0,0.0,0.1003
+17-2151.00,"Mining and Geological Engineers, Including Mining Safety Engineers",18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2161.00,Nuclear Engineers,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2171.00,Petroleum Engineers,23,23,0,0,0.0,0.0362,0.0362,0.0362,0,0.0,0.0362
+17-2199.03,"Energy Engineers, Except Wind and Solar",21,21,0,0,0.0,0.094,0.094,0.094,0,0.0,0.094
+17-2199.05,Mechatronics Engineers,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2199.06,Microsystems Engineers,25,25,0,0,0.0,0.0789,0.0789,0.0789,0,0.0,0.0789
+17-2199.07,Photonics Engineers,26,26,0,0,0.0,0.11,0.11,0.11,0,0.0,0.11
+17-2199.08,Robotics Engineers,24,24,0,0,0.0,0.1744,0.1744,0.1744,0,0.0,0.1744
+17-2199.09,Nanosystems Engineers,25,25,0,0,0.0,0.1583,0.1583,0.1583,0,0.0,0.1583
+17-2199.10,Wind Energy Engineers,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-2199.11,Solar Energy Systems Engineers,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3011.00,Architectural and Civil Drafters,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3012.00,Electrical and Electronics Drafters,27,27,0,0,0.0,0.1199,0.1199,0.1199,0,0.0,0.1199
+17-3013.00,Mechanical Drafters,16,15,0,1,0.0693,0.0,0.0,0.0693,0,0.0693,0.0
+17-3021.00,Aerospace Engineering and Operations Technologists and Technicians,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3022.00,Civil Engineering Technologists and Technicians,14,14,0,0,0.0,0.0923,0.0923,0.0923,0,0.0,0.0923
+17-3023.00,Electrical and Electronic Engineering Technologists and Technicians,28,28,0,0,0.0,0.0141,0.0141,0.0141,0,0.0,0.0141
+17-3024.00,Electro-Mechanical and Mechatronics Technologists and Technicians,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3024.01,Robotics Technicians,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3025.00,Environmental Engineering Technologists and Technicians,23,23,0,0,0.0,0.0558,0.0558,0.0558,0,0.0,0.0558
+17-3026.00,Industrial Engineering Technologists and Technicians,30,30,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3026.01,Nanotechnology Engineering Technologists and Technicians,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3027.00,Mechanical Engineering Technologists and Technicians,26,26,0,0,0.0,0.0715,0.0715,0.0715,0,0.0,0.0715
+17-3027.01,Automotive Engineering Technicians,18,18,0,0,0.0,0.1575,0.1575,0.1575,0,0.0,0.1575
+17-3028.00,Calibration Technologists and Technicians,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3029.01,Non-Destructive Testing Specialists,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3029.08,Photonics Technicians,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+17-3031.00,Surveying and Mapping Technicians,30,30,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-1011.00,Animal Scientists,9,9,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-1012.00,Food Scientists and Technologists,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-1013.00,Soil and Plant Scientists,27,27,0,0,0.0,0.0716,0.0716,0.0716,0,0.0,0.0716
+19-1021.00,Biochemists and Biophysicists,24,24,0,0,0.0,0.0866,0.0866,0.0866,0,0.0,0.0866
+19-1022.00,Microbiologists,14,14,0,0,0.0,0.0884,0.0884,0.0884,0,0.0,0.0884
+19-1023.00,Zoologists and Wildlife Biologists,14,12,0,2,0.1551,0.0574,0.0679,0.2125,1,0.0692,0.0574
+19-1029.01,Bioinformatics Scientists,20,20,0,0,0.0,0.3686,0.3686,0.3686,0,0.0,0.3686
+19-1029.02,Molecular and Cellular Biologists,22,22,0,0,0.0,0.0403,0.0403,0.0403,0,0.0,0.0403
+19-1029.03,Geneticists,24,24,0,0,0.0,0.3229,0.3229,0.3229,0,0.0,0.3229
+19-1029.04,Biologists,22,22,0,0,0.0,0.1055,0.1055,0.1055,0,0.0,0.1055
+19-1031.00,Conservation Scientists,30,30,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-1031.02,Range Managers,18,17,0,1,0.0265,0.0,0.0,0.0265,0,0.0267,0.0
+19-1031.03,Park Naturalists,20,18,0,2,0.1334,0.0,0.0,0.1334,0,0.1333,0.0
+19-1032.00,Foresters,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-1041.00,Epidemiologists,16,14,0,2,0.1043,0.0303,0.0338,0.1346,0,0.1043,0.0303
+19-1042.00,"Medical Scientists, Except Epidemiologists",14,14,0,0,0.0,0.0251,0.0251,0.0251,0,0.0,0.0251
+19-2011.00,Astronomers,17,17,0,0,0.0,0.2957,0.2957,0.2957,0,0.0,0.2957
+19-2012.00,Physicists,16,15,0,1,0.0417,0.1989,0.2076,0.2406,0,0.0416,0.1989
+19-2021.00,Atmospheric and Space Scientists,27,27,0,0,0.0,0.0576,0.0576,0.0576,0,0.0,0.0576
+19-2031.00,Chemists,12,12,0,0,0.0,0.159,0.159,0.159,0,0.0,0.159
+19-2032.00,Materials Scientists,16,16,0,0,0.0,0.1174,0.1174,0.1174,0,0.0,0.1174
+19-2041.00,"Environmental Scientists and Specialists, Including Health",22,22,0,0,0.0,0.171,0.171,0.171,0,0.0,0.171
+19-2041.01,Climate Change Policy Analysts,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-2041.02,Environmental Restoration Planners,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-2041.03,Industrial Ecologists,38,38,0,0,0.0,0.0243,0.0243,0.0243,0,0.0,0.0243
+19-2042.00,"Geoscientists, Except Hydrologists and Geographers",32,32,0,0,0.0,0.0625,0.0625,0.0625,0,0.0,0.0625
+19-2043.00,Hydrologists,25,24,0,1,0.0533,0.0,0.0,0.0533,1,0.0,0.0502
+19-2099.01,Remote Sensing Scientists and Technologists,24,24,0,0,0.0,0.0629,0.0629,0.0629,0,0.0,0.0629
+19-3011.00,Economists,14,13,0,1,0.0969,0.2855,0.3161,0.3824,0,0.0969,0.2855
+19-3011.01,Environmental Economists,20,20,0,0,0.0,0.1203,0.1203,0.1203,0,0.0,0.1203
+19-3022.00,Survey Researchers,16,16,0,0,0.0,0.3198,0.3198,0.3198,0,0.0,0.3198
+19-3032.00,Industrial-Organizational Psychologists,25,25,0,0,0.0,0.2112,0.2112,0.2112,0,0.0,0.2112
+19-3033.00,Clinical and Counseling Psychologists,30,29,0,1,0.018,0.045,0.0458,0.063,0,0.018,0.045
+19-3034.00,School Psychologists,19,19,0,0,0.0,0.0709,0.0709,0.0709,0,0.0,0.0709
+19-3039.02,Neuropsychologists,14,14,0,0,0.0,0.1125,0.1125,0.1125,0,0.0,0.1125
+19-3039.03,Clinical Neuropsychologists,18,18,0,0,0.0,0.0973,0.0973,0.0973,0,0.0,0.0973
+19-3041.00,Sociologists,15,13,0,2,0.0912,0.2883,0.3172,0.3795,0,0.0912,0.2883
+19-3051.00,Urban and Regional Planners,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-3091.00,Anthropologists and Archeologists,30,30,0,0,0.0,0.1442,0.1442,0.1442,0,0.0,0.1442
+19-3092.00,Geographers,12,12,0,0,0.0,0.0727,0.0727,0.0727,0,0.0,0.0727
+19-3093.00,Historians,21,21,0,0,0.0,0.0658,0.0658,0.0658,0,0.0,0.0658
+19-3094.00,Political Scientists,14,14,0,0,0.0,0.3404,0.3404,0.3404,0,0.0,0.3404
+19-3099.01,Transportation Planners,22,22,0,0,0.0,0.0364,0.0364,0.0364,0,0.0,0.0364
+19-4012.00,Agricultural Technicians,26,26,0,0,0.0,0.021,0.021,0.021,0,0.0,0.021
+19-4012.01,Precision Agriculture Technicians,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-4013.00,Food Science Technicians,16,16,0,0,0.0,0.1534,0.1534,0.1534,0,0.0,0.1534
+19-4021.00,Biological Technicians,18,18,0,0,0.0,0.0358,0.0358,0.0358,0,0.0,0.0358
+19-4031.00,Chemical Technicians,16,16,0,0,0.0,0.2846,0.2846,0.2846,0,0.0,0.2846
+19-4042.00,"Environmental Science and Protection Technicians, Including Health",25,25,0,0,0.0,0.0869,0.0869,0.0869,0,0.0,0.0869
+19-4043.00,"Geological Technicians, Except Hydrologic Technicians",23,23,0,0,0.0,0.277,0.277,0.277,0,0.0,0.277
+19-4051.00,Nuclear Technicians,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-4051.02,Nuclear Monitoring Technicians,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+19-4061.00,Social Science Research Assistants,22,22,0,0,0.0,0.4192,0.4192,0.4192,0,0.0,0.4192
+19-4071.00,Forest and Conservation Technicians,20,20,0,0,0.0,0.0539,0.0539,0.0539,0,0.0,0.0539
+19-4092.00,Forensic Science Technicians,24,20,0,4,0.1129,0.0,0.0,0.1129,1,0.0891,0.0
+19-4099.01,Quality Control Analysts,26,26,0,0,0.0,0.0569,0.0569,0.0569,0,0.0,0.0569
+19-4099.03,Remote Sensing Technicians,18,18,0,0,0.0,0.0803,0.0803,0.0803,0,0.0,0.0803
+19-5011.00,Occupational Health and Safety Specialists,22,21,0,1,0.0668,0.0,0.0,0.0668,0,0.0667,0.0
+19-5012.00,Occupational Health and Safety Technicians,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+21-1011.00,Substance Abuse and Behavioral Disorder Counselors,23,23,0,0,0.0,0.0364,0.0364,0.0364,0,0.0,0.0364
+21-1012.00,"Educational, Guidance, and Career Counselors and Advisors",35,32,1,2,0.0919,0.1251,0.1378,0.217,1,0.0342,0.1251
+21-1013.00,Marriage and Family Therapists,17,16,0,1,0.068,0.0,0.0,0.068,0,0.0682,0.0
+21-1014.00,Mental Health Counselors,27,27,0,0,0.0,0.0462,0.0462,0.0462,0,0.0,0.0462
+21-1015.00,Rehabilitation Counselors,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+21-1021.00,"Child, Family, and School Social Workers",21,21,0,0,0.0,0.0138,0.0138,0.0138,0,0.0,0.0138
+21-1022.00,Healthcare Social Workers,17,17,0,0,0.0,0.0794,0.0794,0.0794,0,0.0,0.0794
+21-1023.00,Mental Health and Substance Abuse Social Workers,13,13,0,0,0.0,0.0963,0.0963,0.0963,0,0.0,0.0963
+21-1091.00,Health Education Specialists,16,16,0,0,0.0,0.1147,0.1147,0.1147,0,0.0,0.1147
+21-1092.00,Probation Officers and Correctional Treatment Specialists,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+21-1093.00,Social and Human Service Assistants,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+21-1094.00,Community Health Workers,29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+21-2011.00,Clergy,21,21,0,0,0.0,0.0895,0.0895,0.0895,0,0.0,0.0895
+21-2021.00,"Directors, Religious Activities and Education",19,19,0,0,0.0,0.1007,0.1007,0.1007,0,0.0,0.1007
+23-1011.00,Lawyers,22,21,0,1,0.0461,0.1212,0.1271,0.1673,0,0.046,0.1212
+23-1012.00,Judicial Law Clerks,18,18,0,0,0.0,0.1827,0.1827,0.1827,0,0.0,0.1827
+23-1021.00,"Administrative Law Judges, Adjudicators, and Hearing Officers",14,14,0,0,0.0,0.2406,0.2406,0.2406,0,0.0,0.2406
+23-1022.00,"Arbitrators, Mediators, and Conciliators",20,20,0,0,0.0,0.2314,0.2314,0.2314,0,0.0,0.2314
+23-1023.00,"Judges, Magistrate Judges, and Magistrates",21,21,0,0,0.0,0.1852,0.1852,0.1852,0,0.0,0.1852
+23-2011.00,Paralegals and Legal Assistants,12,7,4,1,0.1659,0.1135,0.1361,0.2794,1,0.0,0.2353
+23-2093.00,"Title Examiners, Abstractors, and Searchers",17,17,0,0,0.0,0.0286,0.0286,0.0286,0,0.0,0.0286
+25-1011.00,"Business Teachers, Postsecondary",25,25,0,0,0.0,0.3268,0.3268,0.3268,0,0.0,0.3268
+25-1021.00,"Computer Science Teachers, Postsecondary",26,26,0,0,0.0,0.2911,0.2911,0.2911,0,0.0,0.2911
+25-1022.00,"Mathematical Science Teachers, Postsecondary",23,23,0,0,0.0,0.3442,0.3442,0.3442,0,0.0,0.3442
+25-1031.00,"Architecture Teachers, Postsecondary",22,22,0,0,0.0,0.2737,0.2737,0.2737,0,0.0,0.2737
+25-1032.00,"Engineering Teachers, Postsecondary",24,24,0,0,0.0,0.3362,0.3362,0.3362,0,0.0,0.3362
+25-1041.00,"Agricultural Sciences Teachers, Postsecondary",23,23,0,0,0.0,0.2915,0.2915,0.2915,0,0.0,0.2915
+25-1042.00,"Biological Science Teachers, Postsecondary",27,27,0,0,0.0,0.3284,0.3284,0.3284,0,0.0,0.3284
+25-1043.00,"Forestry and Conservation Science Teachers, Postsecondary",25,25,0,0,0.0,0.2968,0.2968,0.2968,0,0.0,0.2968
+25-1051.00,"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary",26,26,0,0,0.0,0.3607,0.3607,0.3607,0,0.0,0.3607
+25-1052.00,"Chemistry Teachers, Postsecondary",28,28,0,0,0.0,0.3162,0.3162,0.3162,0,0.0,0.3162
+25-1053.00,"Environmental Science Teachers, Postsecondary",25,25,0,0,0.0,0.3119,0.3119,0.3119,0,0.0,0.3119
+25-1054.00,"Physics Teachers, Postsecondary",24,24,0,0,0.0,0.3409,0.3409,0.3409,0,0.0,0.3409
+25-1061.00,"Anthropology and Archeology Teachers, Postsecondary",27,26,0,1,0.0127,0.364,0.3687,0.3767,0,0.0126,0.364
+25-1062.00,"Area, Ethnic, and Cultural Studies Teachers, Postsecondary",23,23,0,0,0.0,0.318,0.318,0.318,0,0.0,0.318
+25-1063.00,"Economics Teachers, Postsecondary",22,22,0,0,0.0,0.3357,0.3357,0.3357,0,0.0,0.3357
+25-1064.00,"Geography Teachers, Postsecondary",25,25,0,0,0.0,0.2922,0.2922,0.2922,0,0.0,0.2922
+25-1065.00,"Political Science Teachers, Postsecondary",22,22,0,0,0.0,0.3323,0.3323,0.3323,0,0.0,0.3323
+25-1066.00,"Psychology Teachers, Postsecondary",29,29,0,0,0.0,0.306,0.306,0.306,0,0.0,0.306
+25-1067.00,"Sociology Teachers, Postsecondary",24,24,0,0,0.0,0.3164,0.3164,0.3164,0,0.0,0.3164
+25-1071.00,"Health Specialties Teachers, Postsecondary",22,22,0,0,0.0,0.2964,0.2964,0.2964,0,0.0,0.2964
+25-1072.00,"Nursing Instructors and Teachers, Postsecondary",29,29,0,0,0.0,0.2566,0.2566,0.2566,0,0.0,0.2566
+25-1081.00,"Education Teachers, Postsecondary",24,24,0,0,0.0,0.3212,0.3212,0.3212,0,0.0,0.3212
+25-1082.00,"Library Science Teachers, Postsecondary",25,25,0,0,0.0,0.339,0.339,0.339,0,0.0,0.339
+25-1111.00,"Criminal Justice and Law Enforcement Teachers, Postsecondary",23,23,0,0,0.0,0.3253,0.3253,0.3253,0,0.0,0.3253
+25-1112.00,"Law Teachers, Postsecondary",23,23,0,0,0.0,0.3261,0.3261,0.3261,0,0.0,0.3261
+25-1113.00,"Social Work Teachers, Postsecondary",24,24,0,0,0.0,0.2999,0.2999,0.2999,0,0.0,0.2999
+25-1121.00,"Art, Drama, and Music Teachers, Postsecondary",28,28,0,0,0.0,0.2397,0.2397,0.2397,0,0.0,0.2397
+25-1122.00,"Communications Teachers, Postsecondary",23,23,0,0,0.0,0.3364,0.3364,0.3364,0,0.0,0.3364
+25-1123.00,"English Language and Literature Teachers, Postsecondary",33,33,0,0,0.0,0.3472,0.3472,0.3472,0,0.0,0.3472
+25-1124.00,"Foreign Language and Literature Teachers, Postsecondary",24,24,0,0,0.0,0.3544,0.3544,0.3544,0,0.0,0.3544
+25-1125.00,"History Teachers, Postsecondary",25,25,0,0,0.0,0.2901,0.2901,0.2901,0,0.0,0.2901
+25-1126.00,"Philosophy and Religion Teachers, Postsecondary",22,22,0,0,0.0,0.3662,0.3662,0.3662,0,0.0,0.3662
+25-1192.00,"Family and Consumer Sciences Teachers, Postsecondary",23,23,0,0,0.0,0.3222,0.3222,0.3222,0,0.0,0.3222
+25-1193.00,"Recreation and Fitness Studies Teachers, Postsecondary",23,23,0,0,0.0,0.3631,0.3631,0.3631,0,0.0,0.3631
+25-1194.00,"Career/Technical Education Teachers, Postsecondary",20,20,0,0,0.0,0.16,0.16,0.16,0,0.0,0.16
+25-2011.00,"Preschool Teachers, Except Special Education",34,33,1,0,0.0,0.0994,0.0994,0.0994,0,0.0,0.0994
+25-2012.00,"Kindergarten Teachers, Except Special Education",37,36,1,0,0.0,0.1208,0.1208,0.1208,0,0.0,0.1208
+25-2021.00,"Elementary School Teachers, Except Special Education",38,37,1,0,0.0,0.2165,0.2165,0.2165,0,0.0,0.2165
+25-2022.00,"Middle School Teachers, Except Special and Career/Technical Education",35,34,1,0,0.0,0.3146,0.3146,0.3146,0,0.0,0.3146
+25-2023.00,"Career/Technical Education Teachers, Middle School",31,30,1,0,0.0,0.2156,0.2156,0.2156,0,0.0,0.2156
+25-2031.00,"Secondary School Teachers, Except Special and Career/Technical Education",32,31,1,0,0.0,0.2667,0.2667,0.2667,0,0.0,0.2667
+25-2032.00,"Career/Technical Education Teachers, Secondary School",33,32,1,0,0.0,0.1835,0.1835,0.1835,0,0.0,0.1835
+25-2051.00,"Special Education Teachers, Preschool",36,35,1,0,0.0,0.0955,0.0955,0.0955,0,0.0,0.0955
+25-2055.00,"Special Education Teachers, Kindergarten",29,27,0,2,0.0985,0.1708,0.1895,0.2693,0,0.0983,0.1708
+25-2056.00,"Special Education Teachers, Elementary School",30,28,0,2,0.0976,0.1498,0.166,0.2474,0,0.0976,0.1498
+25-2057.00,"Special Education Teachers, Middle School",40,39,0,1,0.0314,0.191,0.1972,0.2224,0,0.0315,0.191
+25-2058.00,"Special Education Teachers, Secondary School",40,39,0,1,0.0272,0.19,0.1953,0.2172,0,0.0271,0.19
+25-2059.01,Adapted Physical Education Specialists,20,19,0,1,0.0428,0.0335,0.035,0.0763,1,0.0,0.0335
+25-3011.00,"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors",37,36,1,0,0.0,0.2025,0.2025,0.2025,0,0.0,0.2025
+25-3021.00,Self-Enrichment Teachers,30,30,0,0,0.0,0.1801,0.1801,0.1801,0,0.0,0.1801
+25-3031.00,"Substitute Teachers, Short-Term",18,17,0,1,0.0289,0.0447,0.046,0.0736,0,0.0288,0.0447
+25-3041.00,Tutors,19,19,0,0,0.0,0.2163,0.2163,0.2163,0,0.0,0.2163
+25-4011.00,Archivists,13,13,0,0,0.0,0.1224,0.1224,0.1224,0,0.0,0.1224
+25-4012.00,Curators,15,15,0,0,0.0,0.3784,0.3784,0.3784,0,0.0,0.3784
+25-4013.00,Museum Technicians and Conservators,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+25-4022.00,Librarians and Media Collections Specialists,30,30,0,0,0.0,0.2038,0.2038,0.2038,0,0.0,0.2038
+25-4031.00,Library Technicians,31,31,0,0,0.0,0.0696,0.0696,0.0696,0,0.0,0.0696
+25-9021.00,Farm and Home Management Educators,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+25-9031.00,Instructional Coordinators,13,13,0,0,0.0,0.1611,0.1611,0.1611,0,0.0,0.1611
+25-9042.00,"Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education",28,28,0,0,0.0,0.1216,0.1216,0.1216,0,0.0,0.1216
+25-9043.00,"Teaching Assistants, Special Education",30,29,0,1,0.0403,0.0724,0.0754,0.1127,0,0.0405,0.0724
+25-9044.00,"Teaching Assistants, Postsecondary",20,20,0,0,0.0,0.1026,0.1026,0.1026,0,0.0,0.1026
+27-1011.00,Art Directors,16,16,0,0,0.0,0.1922,0.1922,0.1922,0,0.0,0.1922
+27-1012.00,Craft Artists,16,15,0,1,0.0622,0.0758,0.0808,0.138,0,0.0624,0.0758
+27-1013.00,"Fine Artists, Including Painters, Sculptors, and Illustrators",28,28,0,0,0.0,0.3063,0.3063,0.3063,0,0.0,0.3063
+27-1014.00,Special Effects Artists and Animators,13,13,0,0,0.0,0.3146,0.3146,0.3146,0,0.0,0.3146
+27-1021.00,Commercial and Industrial Designers,17,17,0,0,0.0,0.0387,0.0387,0.0387,0,0.0,0.0387
+27-1022.00,Fashion Designers,20,20,0,0,0.0,0.0757,0.0757,0.0757,0,0.0,0.0757
+27-1023.00,Floral Designers,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-1024.00,Graphic Designers,19,16,0,3,0.1358,0.1913,0.2214,0.3271,0,0.1358,0.1913
+27-1025.00,Interior Designers,16,15,0,1,0.0676,0.0,0.0,0.0676,0,0.0677,0.0
+27-1026.00,Merchandise Displayers and Window Trimmers,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-1027.00,Set and Exhibit Designers,27,27,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-2011.00,Actors,18,18,0,0,0.0,0.117,0.117,0.117,0,0.0,0.117
+27-2012.00,Producers and Directors,27,27,0,0,0.0,0.2676,0.2676,0.2676,0,0.0,0.2676
+27-2012.03,Media Programming Directors,23,23,0,0,0.0,0.0303,0.0303,0.0303,0,0.0,0.0303
+27-2012.04,Talent Directors,15,15,0,0,0.0,0.0584,0.0584,0.0584,0,0.0,0.0584
+27-2012.05,Media Technical Directors/Managers,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-2021.00,Athletes and Sports Competitors,9,9,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-2022.00,Coaches and Scouts,27,27,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-2023.00,"Umpires, Referees, and Other Sports Officials",16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-2031.00,Dancers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-2032.00,Choreographers,18,18,0,0,0.0,0.0547,0.0547,0.0547,0,0.0,0.0547
+27-2041.00,Music Directors and Composers,28,28,0,0,0.0,0.0252,0.0252,0.0252,0,0.0,0.0252
+27-2042.00,Musicians and Singers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-2091.00,"Disc Jockeys, Except Radio",19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-3011.00,Broadcast Announcers and Radio Disc Jockeys,24,24,0,0,0.0,0.0503,0.0503,0.0503,0,0.0,0.0503
+27-3023.00,"News Analysts, Reporters, and Journalists",30,30,0,0,0.0,0.1328,0.1328,0.1328,0,0.0,0.1328
+27-3031.00,Public Relations Specialists,18,18,0,0,0.0,0.3997,0.3997,0.3997,0,0.0,0.3997
+27-3041.00,Editors,22,20,0,2,0.1119,0.175,0.197,0.2869,0,0.1118,0.175
+27-3042.00,Technical Writers,15,15,0,0,0.0,0.4588,0.4588,0.4588,0,0.0,0.4588
+27-3043.00,Writers and Authors,20,20,0,0,0.0,0.1892,0.1892,0.1892,0,0.0,0.1892
+27-3043.05,"Poets, Lyricists and Creative Writers",16,16,0,0,0.0,0.2492,0.2492,0.2492,0,0.0,0.2492
+27-3091.00,Interpreters and Translators,17,17,0,0,0.0,0.1892,0.1892,0.1892,0,0.0,0.1892
+27-3092.00,Court Reporters and Simultaneous Captioners,15,13,0,2,0.1013,0.159,0.1769,0.2603,0,0.1014,0.159
+27-4011.00,Audio and Video Technicians,29,29,0,0,0.0,0.0295,0.0295,0.0295,0,0.0,0.0295
+27-4012.00,Broadcast Technicians,28,27,0,1,0.009,0.0119,0.012,0.0209,0,0.0091,0.0119
+27-4014.00,Sound Engineering Technicians,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+27-4021.00,Photographers,28,28,0,0,0.0,0.11,0.11,0.11,0,0.0,0.11
+27-4031.00,"Camera Operators, Television, Video, and Film",21,21,0,0,0.0,0.1296,0.1296,0.1296,0,0.0,0.1296
+27-4032.00,Film and Video Editors,22,22,0,0,0.0,0.2094,0.2094,0.2094,0,0.0,0.2094
+29-1011.00,Chiropractors,13,11,0,2,0.1274,0.087,0.0997,0.2144,0,0.1274,0.087
+29-1021.00,"Dentists, General",20,20,0,0,0.0,0.0614,0.0614,0.0614,0,0.0,0.0614
+29-1022.00,Oral and Maxillofacial Surgeons,15,14,0,1,0.0569,0.0,0.0,0.0569,0,0.0569,0.0
+29-1023.00,Orthodontists,11,10,0,1,0.0958,0.0792,0.0876,0.175,0,0.0958,0.0792
+29-1024.00,Prosthodontists,12,10,1,1,0.1187,0.0,0.0,0.1187,0,0.1187,0.0
+29-1031.00,Dietitians and Nutritionists,28,28,0,0,0.0,0.1032,0.1032,0.1032,0,0.0,0.1032
+29-1041.00,Optometrists,10,10,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1051.00,Pharmacists,21,21,0,0,0.0,0.0602,0.0602,0.0602,0,0.0,0.0602
+29-1071.00,Physician Assistants,12,12,0,0,0.0,0.0781,0.0781,0.0781,0,0.0,0.0781
+29-1071.01,Anesthesiologist Assistants,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1081.00,Podiatrists,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1122.00,Occupational Therapists,17,16,1,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1122.01,"Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists",21,21,0,0,0.0,0.0376,0.0376,0.0376,0,0.0,0.0376
+29-1123.00,Physical Therapists,24,24,0,0,0.0,0.0368,0.0368,0.0368,0,0.0,0.0368
+29-1124.00,Radiation Therapists,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1125.00,Recreational Therapists,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1126.00,Respiratory Therapists,23,22,0,1,0.0157,0.0,0.0,0.0157,0,0.0158,0.0
+29-1127.00,Speech-Language Pathologists,23,22,1,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1128.00,Exercise Physiologists,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1129.01,Art Therapists,25,25,0,0,0.0,0.06,0.06,0.06,0,0.0,0.06
+29-1129.02,Music Therapists,30,30,0,0,0.0,0.0464,0.0464,0.0464,0,0.0,0.0464
+29-1131.00,Veterinarians,21,21,0,0,0.0,0.0615,0.0615,0.0615,0,0.0,0.0615
+29-1141.00,Registered Nurses,27,27,0,0,0.0,0.0609,0.0609,0.0609,0,0.0,0.0609
+29-1141.01,Acute Care Nurses,27,27,0,0,0.0,0.0262,0.0262,0.0262,0,0.0,0.0262
+29-1141.02,Advanced Practice Psychiatric Nurses,24,24,0,0,0.0,0.0547,0.0547,0.0547,0,0.0,0.0547
+29-1141.03,Critical Care Nurses,29,29,0,0,0.0,0.0887,0.0887,0.0887,0,0.0,0.0887
+29-1141.04,Clinical Nurse Specialists,30,29,0,1,0.0285,0.0547,0.0563,0.0832,0,0.0285,0.0547
+29-1151.00,Nurse Anesthetists,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1161.00,Nurse Midwives,21,21,0,0,0.0,0.0838,0.0838,0.0838,0,0.0,0.0838
+29-1171.00,Nurse Practitioners,27,27,0,0,0.0,0.0697,0.0697,0.0697,0,0.0,0.0697
+29-1181.00,Audiologists,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1211.00,Anesthesiologists,20,18,0,2,0.0751,0.0,0.0,0.0751,0,0.0752,0.0
+29-1213.00,Dermatologists,18,18,0,0,0.0,0.0932,0.0932,0.0932,0,0.0,0.0932
+29-1214.00,Emergency Medicine Physicians,17,17,0,0,0.0,0.048,0.048,0.048,0,0.0,0.048
+29-1215.00,Family Medicine Physicians,12,12,0,0,0.0,0.1798,0.1798,0.1798,0,0.0,0.1798
+29-1216.00,General Internal Medicine Physicians,19,19,0,0,0.0,0.1828,0.1828,0.1828,0,0.0,0.1828
+29-1217.00,Neurologists,24,24,0,0,0.0,0.0406,0.0406,0.0406,0,0.0,0.0406
+29-1218.00,Obstetricians and Gynecologists,15,15,0,0,0.0,0.2447,0.2447,0.2447,0,0.0,0.2447
+29-1221.00,"Pediatricians, General",17,17,0,0,0.0,0.1091,0.1091,0.1091,0,0.0,0.1091
+29-1222.00,"Physicians, Pathologists",19,19,0,0,0.0,0.1466,0.1466,0.1466,0,0.0,0.1466
+29-1223.00,Psychiatrists,12,12,0,0,0.0,0.1106,0.1106,0.1106,0,0.0,0.1106
+29-1224.00,Radiologists,17,17,0,0,0.0,0.2204,0.2204,0.2204,0,0.0,0.2204
+29-1229.01,Allergists and Immunologists,16,16,0,0,0.0,0.2599,0.2599,0.2599,0,0.0,0.2599
+29-1229.02,Hospitalists,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1229.03,Urologists,14,14,0,0,0.0,0.0906,0.0906,0.0906,0,0.0,0.0906
+29-1229.04,Physical Medicine and Rehabilitation Physicians,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1229.05,Preventive Medicine Physicians,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1229.06,Sports Medicine Physicians,27,27,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1241.00,"Ophthalmologists, Except Pediatric",18,18,0,0,0.0,0.0546,0.0546,0.0546,0,0.0,0.0546
+29-1291.00,Acupuncturists,18,18,0,0,0.0,0.045,0.045,0.045,0,0.0,0.045
+29-1292.00,Dental Hygienists,16,16,0,0,0.0,0.0689,0.0689,0.0689,0,0.0,0.0689
+29-1299.01,Naturopathic Physicians,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-1299.02,Orthoptists,16,15,0,1,0.0731,0.0837,0.0903,0.1568,0,0.0731,0.0837
+29-2011.00,Medical and Clinical Laboratory Technologists,15,15,0,0,0.0,0.2183,0.2183,0.2183,0,0.0,0.2183
+29-2011.01,Cytogenetic Technologists,30,29,1,0,0.0,0.0206,0.0206,0.0206,0,0.0,0.0206
+29-2011.02,Cytotechnologists,13,13,0,0,0.0,0.1244,0.1244,0.1244,0,0.0,0.1244
+29-2011.04,Histotechnologists,16,16,0,0,0.0,0.0394,0.0394,0.0394,0,0.0,0.0394
+29-2012.00,Medical and Clinical Laboratory Technicians,14,13,0,1,0.1093,0.0561,0.063,0.1654,0,0.1094,0.0561
+29-2012.01,Histology Technicians,8,8,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2031.00,Cardiovascular Technologists and Technicians,21,21,0,0,0.0,0.0962,0.0962,0.0962,0,0.0,0.0962
+29-2032.00,Diagnostic Medical Sonographers,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2033.00,Nuclear Medicine Technologists,17,17,0,0,0.0,0.079,0.079,0.079,0,0.0,0.079
+29-2034.00,Radiologic Technologists and Technicians,30,29,0,1,0.0279,0.0287,0.0295,0.0566,1,0.0,0.0287
+29-2035.00,Magnetic Resonance Imaging Technologists,24,22,0,2,0.1053,0.0889,0.0994,0.1942,1,0.0628,0.0889
+29-2036.00,Medical Dosimetrists,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2043.00,Paramedics,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2051.00,Dietetic Technicians,13,13,0,0,0.0,0.1885,0.1885,0.1885,0,0.0,0.1885
+29-2052.00,Pharmacy Technicians,21,21,0,0,0.0,0.0717,0.0717,0.0717,0,0.0,0.0717
+29-2053.00,Psychiatric Technicians,16,14,2,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2055.00,Surgical Technologists,18,16,0,2,0.0607,0.0,0.0,0.0607,0,0.0607,0.0
+29-2056.00,Veterinary Technologists and Technicians,31,31,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2057.00,Ophthalmic Medical Technicians,20,20,0,0,0.0,0.0556,0.0556,0.0556,0,0.0,0.0556
+29-2061.00,Licensed Practical and Licensed Vocational Nurses,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2072.00,Medical Records Specialists,16,16,0,0,0.0,0.4562,0.4562,0.4562,0,0.0,0.4562
+29-2081.00,"Opticians, Dispensing",21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2091.00,Orthotists and Prosthetists,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2092.00,Hearing Aid Specialists,11,11,0,0,0.0,0.0428,0.0428,0.0428,0,0.0,0.0428
+29-2099.01,Neurodiagnostic Technologists,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-2099.05,Ophthalmic Medical Technologists,31,31,0,0,0.0,0.0382,0.0382,0.0382,0,0.0,0.0382
+29-2099.08,Patient Representatives,13,13,0,0,0.0,0.1793,0.1793,0.1793,0,0.0,0.1793
+29-9091.00,Athletic Trainers,23,23,0,0,0.0,0.0617,0.0617,0.0617,0,0.0,0.0617
+29-9092.00,Genetic Counselors,19,19,0,0,0.0,0.1069,0.1069,0.1069,0,0.0,0.1069
+29-9093.00,Surgical Assistants,28,28,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+29-9099.01,Midwives,36,36,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-1121.00,Home Health Aides,15,14,0,1,0.028,0.0,0.0,0.028,0,0.0279,0.0
+31-1122.00,Personal Care Aides,11,11,0,0,0.0,0.0748,0.0748,0.0748,0,0.0,0.0748
+31-1131.00,Nursing Assistants,33,33,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-1132.00,Orderlies,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-1133.00,Psychiatric Aides,17,15,0,2,0.1191,0.0,0.0,0.1191,0,0.1191,0.0
+31-2011.00,Occupational Therapy Assistants,22,21,1,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-2012.00,Occupational Therapy Aides,15,14,1,0,0.0,0.0681,0.0681,0.0681,0,0.0,0.0681
+31-2021.00,Physical Therapist Assistants,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-2022.00,Physical Therapist Aides,19,19,0,0,0.0,0.0363,0.0363,0.0363,0,0.0,0.0363
+31-9011.00,Massage Therapists,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-9091.00,Dental Assistants,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-9092.00,Medical Assistants,20,20,0,0,0.0,0.0546,0.0546,0.0546,0,0.0,0.0546
+31-9093.00,Medical Equipment Preparers,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-9094.00,Medical Transcriptionists,15,15,0,0,0.0,0.3962,0.3962,0.3962,0,0.0,0.3962
+31-9095.00,Pharmacy Aides,17,17,0,0,0.0,0.0823,0.0823,0.0823,0,0.0,0.0823
+31-9096.00,Veterinary Assistants and Laboratory Animal Caretakers,28,28,0,0,0.0,0.0291,0.0291,0.0291,0,0.0,0.0291
+31-9097.00,Phlebotomists,23,22,0,1,0.0683,0.0,0.0,0.0683,0,0.0682,0.0
+31-9099.01,Speech-Language Pathology Assistants,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+31-9099.02,Endoscopy Technicians,12,12,0,0,0.0,0.0314,0.0314,0.0314,0,0.0,0.0314
+33-1011.00,First-Line Supervisors of Correctional Officers,23,23,0,0,0.0,0.1054,0.1054,0.1054,0,0.0,0.1054
+33-1012.00,First-Line Supervisors of Police and Detectives,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-1021.00,First-Line Supervisors of Firefighting and Prevention Workers,30,30,0,0,0.0,0.049,0.049,0.049,0,0.0,0.049
+33-1091.00,First-Line Supervisors of Security Workers,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-2011.00,Firefighters,30,28,0,2,0.054,0.0,0.0,0.054,0,0.0542,0.0
+33-2021.00,Fire Inspectors and Investigators,30,30,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-2022.00,Forest Fire Inspectors and Prevention Specialists,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-3011.00,Bailiffs,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-3012.00,Correctional Officers and Jailers,27,26,0,1,0.0269,0.0,0.0,0.0269,0,0.0268,0.0
+33-3021.00,Detectives and Criminal Investigators,30,30,0,0,0.0,0.0409,0.0409,0.0409,0,0.0,0.0409
+33-3021.02,Police Identification and Records Officers,16,14,1,1,0.0518,0.0,0.0,0.0518,0,0.0518,0.0
+33-3021.06,Intelligence Analysts,21,20,0,1,0.0632,0.1254,0.1339,0.1886,0,0.0631,0.1254
+33-3031.00,Fish and Game Wardens,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-3041.00,Parking Enforcement Workers,20,19,0,1,0.0202,0.0,0.0,0.0202,1,0.0,0.0
+33-3051.00,Police and Sheriff's Patrol Officers,30,29,0,1,0.0339,0.0495,0.0512,0.0834,0,0.0338,0.0495
+33-3051.04,Customs and Border Protection Officers,11,11,0,0,0.0,0.1436,0.1436,0.1436,0,0.0,0.1436
+33-3052.00,Transit and Railroad Police,12,12,0,0,0.0,0.1058,0.1058,0.1058,0,0.0,0.1058
+33-9011.00,Animal Control Workers,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-9021.00,Private Detectives and Investigators,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-9031.00,Gambling Surveillance Officers and Gambling Investigators,8,8,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-9032.00,Security Guards,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-9091.00,Crossing Guards and Flaggers,12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-9092.00,"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers",15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-9093.00,Transportation Security Screeners,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+33-9094.00,School Bus Monitors,18,17,0,1,0.0766,0.0,0.0,0.0766,0,0.0767,0.0
+33-9099.02,Retail Loss Prevention Specialists,21,21,0,0,0.0,0.1003,0.1003,0.1003,0,0.0,0.1003
+35-1011.00,Chefs and Head Cooks,21,21,0,0,0.0,0.0421,0.0421,0.0421,0,0.0,0.0421
+35-1012.00,First-Line Supervisors of Food Preparation and Serving Workers,26,26,0,0,0.0,0.0711,0.0711,0.0711,0,0.0,0.0711
+35-2011.00,"Cooks, Fast Food",20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-2012.00,"Cooks, Institution and Cafeteria",17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-2013.00,"Cooks, Private Household",13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-2014.00,"Cooks, Restaurant",20,20,0,0,0.0,0.0094,0.0094,0.0094,0,0.0,0.0094
+35-2015.00,"Cooks, Short Order",11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-2021.00,Food Preparation Workers,31,31,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-3011.00,Bartenders,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-3023.00,Fast Food and Counter Workers,27,27,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-3023.01,Baristas,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-3031.00,Waiters and Waitresses,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-3041.00,"Food Servers, Nonrestaurant",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-9011.00,Dining Room and Cafeteria Attendants and Bartender Helpers,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-9021.00,Dishwashers,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+35-9031.00,"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop",20,20,0,0,0.0,0.0604,0.0604,0.0604,0,0.0,0.0604
+37-1011.00,First-Line Supervisors of Housekeeping and Janitorial Workers,26,26,0,0,0.0,0.0433,0.0433,0.0433,0,0.0,0.0433
+37-1012.00,"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers",28,28,0,0,0.0,0.0756,0.0756,0.0756,0,0.0,0.0756
+37-2011.00,"Janitors and Cleaners, Except Maids and Housekeeping Cleaners",21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+37-2012.00,Maids and Housekeeping Cleaners,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+37-2021.00,Pest Control Workers,14,14,0,0,0.0,0.1663,0.1663,0.1663,0,0.0,0.1663
+37-3011.00,Landscaping and Groundskeeping Workers,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+37-3012.00,"Pesticide Handlers, Sprayers, and Applicators, Vegetation",12,10,0,2,0.2397,0.0,0.0,0.2397,0,0.2397,0.0
+37-3013.00,Tree Trimmers and Pruners,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-1013.00,First-Line Supervisors of Gambling Services Workers,28,28,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-1014.00,"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services",19,19,0,0,0.0,0.0713,0.0713,0.0713,0,0.0,0.0713
+39-1022.00,First-Line Supervisors of Personal Service Workers,17,17,0,0,0.0,0.0862,0.0862,0.0862,0,0.0,0.0862
+39-2011.00,Animal Trainers,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-2021.00,Animal Caretakers,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-3011.00,Gambling Dealers,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-3012.00,Gambling and Sports Book Writers and Runners,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-3021.00,Motion Picture Projectionists,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-3031.00,"Ushers, Lobby Attendants, and Ticket Takers",23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-3091.00,Amusement and Recreation Attendants,17,17,0,0,0.0,0.1232,0.1232,0.1232,0,0.0,0.1232
+39-3092.00,Costume Attendants,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-3093.00,"Locker Room, Coatroom, and Dressing Room Attendants",24,23,0,1,0.0155,0.0,0.0,0.0155,0,0.0154,0.0
+39-4011.00,Embalmers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-4021.00,Funeral Attendants,24,24,0,0,0.0,0.04,0.04,0.04,0,0.0,0.04
+39-4031.00,"Morticians, Undertakers, and Funeral Arrangers",22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-5011.00,Barbers,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-5012.00,"Hairdressers, Hairstylists, and Cosmetologists",20,20,0,0,0.0,0.071,0.071,0.071,0,0.0,0.071
+39-5091.00,"Makeup Artists, Theatrical and Performance",22,21,0,1,0.0794,0.0,0.0,0.0794,0,0.0795,0.0
+39-5092.00,Manicurists and Pedicurists,18,18,0,0,0.0,0.0523,0.0523,0.0523,0,0.0,0.0523
+39-5093.00,Shampooers,4,4,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-5094.00,Skincare Specialists,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-6011.00,Baggage Porters and Bellhops,17,16,1,0,0.0,0.0953,0.0953,0.0953,0,0.0,0.0953
+39-6012.00,Concierges,18,16,0,2,0.1057,0.2188,0.2447,0.3245,0,0.1053,0.2188
+39-7011.00,Tour Guides and Escorts,19,19,0,0,0.0,0.0179,0.0179,0.0179,0,0.0,0.0179
+39-7012.00,Travel Guides,17,17,0,0,0.0,0.1568,0.1568,0.1568,0,0.0,0.1568
+39-9011.00,Childcare Workers,24,22,2,0,0.0,0.0321,0.0321,0.0321,0,0.0,0.0321
+39-9011.01,Nannies,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-9031.00,Exercise Trainers and Group Fitness Instructors,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-9032.00,Recreation Workers,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+39-9041.00,Residential Advisors,30,30,0,0,0.0,0.0764,0.0764,0.0764,0,0.0,0.0764
+41-1011.00,First-Line Supervisors of Retail Sales Workers,21,21,0,0,0.0,0.3085,0.3085,0.3085,0,0.0,0.3085
+41-1012.00,First-Line Supervisors of Non-Retail Sales Workers,18,18,0,0,0.0,0.2329,0.2329,0.2329,0,0.0,0.2329
+41-2011.00,Cashiers,28,28,0,0,0.0,0.0973,0.0973,0.0973,0,0.0,0.0973
+41-2012.00,Gambling Change Persons and Booth Cashiers,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+41-2021.00,Counter and Rental Clerks,16,16,0,0,0.0,0.2392,0.2392,0.2392,0,0.0,0.2392
+41-2022.00,Parts Salespersons,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+41-2031.00,Retail Salespersons,24,24,0,0,0.0,0.251,0.251,0.251,0,0.0,0.251
+41-3011.00,Advertising Sales Agents,20,20,0,0,0.0,0.135,0.135,0.135,0,0.0,0.135
+41-3021.00,Insurance Sales Agents,19,19,0,0,0.0,0.2522,0.2522,0.2522,0,0.0,0.2522
+41-3031.00,"Securities, Commodities, and Financial Services Sales Agents",26,26,0,0,0.0,0.4183,0.4183,0.4183,0,0.0,0.4183
+41-3041.00,Travel Agents,8,8,0,0,0.0,0.349,0.349,0.349,0,0.0,0.349
+41-3091.00,"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel",15,15,0,0,0.0,0.4769,0.4769,0.4769,0,0.0,0.4769
+41-4011.00,"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",33,33,0,0,0.0,0.4733,0.4733,0.4733,0,0.0,0.4733
+41-4011.07,Solar Sales Representatives and Assessors,13,13,0,0,0.0,0.0805,0.0805,0.0805,0,0.0,0.0805
+41-4012.00,"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products",18,18,0,0,0.0,0.5877,0.5877,0.5877,0,0.0,0.5877
+41-9011.00,Demonstrators and Product Promoters,21,21,0,0,0.0,0.0716,0.0716,0.0716,0,0.0,0.0716
+41-9012.00,Models,10,9,0,1,0.3002,0.0,0.0,0.3002,0,0.2994,0.0
+41-9021.00,Real Estate Brokers,19,19,0,0,0.0,0.3121,0.3121,0.3121,0,0.0,0.3121
+41-9022.00,Real Estate Sales Agents,33,33,0,0,0.0,0.2784,0.2784,0.2784,0,0.0,0.2784
+41-9031.00,Sales Engineers,25,25,0,0,0.0,0.3185,0.3185,0.3185,0,0.0,0.3185
+41-9041.00,Telemarketers,12,12,0,0,0.0,0.3709,0.3709,0.3709,0,0.0,0.3709
+41-9091.00,"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers",12,12,0,0,0.0,0.2973,0.2973,0.2973,0,0.0,0.2973
+43-1011.00,First-Line Supervisors of Office and Administrative Support Workers,28,28,0,0,0.0,0.1714,0.1714,0.1714,0,0.0,0.1714
+43-2011.00,"Switchboard Operators, Including Answering Service",19,19,0,0,0.0,0.2354,0.2354,0.2354,0,0.0,0.2354
+43-2021.00,Telephone Operators,14,13,1,0,0.0,0.0626,0.0626,0.0626,0,0.0,0.0626
+43-3011.00,Bill and Account Collectors,15,15,0,0,0.0,0.2393,0.2393,0.2393,0,0.0,0.2393
+43-3021.00,Billing and Posting Clerks,26,26,0,0,0.0,0.3347,0.3347,0.3347,0,0.0,0.3347
+43-3031.00,"Bookkeeping, Accounting, and Auditing Clerks",28,28,0,0,0.0,0.1818,0.1818,0.1818,0,0.0,0.1818
+43-3041.00,Gambling Cage Workers,17,17,0,0,0.0,0.0444,0.0444,0.0444,0,0.0,0.0444
+43-3051.00,Payroll and Timekeeping Clerks,21,21,0,0,0.0,0.0338,0.0338,0.0338,0,0.0,0.0338
+43-3061.00,Procurement Clerks,19,19,0,0,0.0,0.2418,0.2418,0.2418,0,0.0,0.2418
+43-3071.00,Tellers,28,28,0,0,0.0,0.0191,0.0191,0.0191,0,0.0,0.0191
+43-4011.00,Brokerage Clerks,10,10,0,0,0.0,0.2505,0.2505,0.2505,0,0.0,0.2505
+43-4021.00,Correspondence Clerks,17,17,0,0,0.0,0.262,0.262,0.262,0,0.0,0.262
+43-4031.00,"Court, Municipal, and License Clerks",29,29,0,0,0.0,0.0873,0.0873,0.0873,0,0.0,0.0873
+43-4041.00,"Credit Authorizers, Checkers, and Clerks",11,11,0,0,0.0,0.1241,0.1241,0.1241,0,0.0,0.1241
+43-4051.00,Customer Service Representatives,13,13,0,0,0.0,0.5587,0.5587,0.5587,0,0.0,0.5587
+43-4061.00,"Eligibility Interviewers, Government Programs",17,17,0,0,0.0,0.078,0.078,0.078,0,0.0,0.078
+43-4071.00,File Clerks,19,19,0,0,0.0,0.1211,0.1211,0.1211,0,0.0,0.1211
+43-4081.00,"Hotel, Motel, and Resort Desk Clerks",20,20,0,0,0.0,0.1275,0.1275,0.1275,0,0.0,0.1275
+43-4111.00,"Interviewers, Except Eligibility and Loan",16,16,0,0,0.0,0.2706,0.2706,0.2706,0,0.0,0.2706
+43-4121.00,"Library Assistants, Clerical",32,32,0,0,0.0,0.1105,0.1105,0.1105,0,0.0,0.1105
+43-4131.00,Loan Interviewers and Clerks,18,18,0,0,0.0,0.1189,0.1189,0.1189,0,0.0,0.1189
+43-4141.00,New Accounts Clerks,15,15,0,0,0.0,0.0181,0.0181,0.0181,0,0.0,0.0181
+43-4151.00,Order Clerks,19,19,0,0,0.0,0.2003,0.2003,0.2003,0,0.0,0.2003
+43-4161.00,"Human Resources Assistants, Except Payroll and Timekeeping",19,19,0,0,0.0,0.3566,0.3566,0.3566,0,0.0,0.3566
+43-4171.00,Receptionists and Information Clerks,18,18,0,0,0.0,0.313,0.313,0.313,0,0.0,0.313
+43-4181.00,Reservation and Transportation Ticket Agents and Travel Clerks,19,19,0,0,0.0,0.2448,0.2448,0.2448,0,0.0,0.2448
+43-5011.00,Cargo and Freight Agents,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+43-5011.01,Freight Forwarders,31,31,0,0,0.0,0.07,0.07,0.07,0,0.0,0.07
+43-5021.00,Couriers and Messengers,16,16,0,0,0.0,0.0706,0.0706,0.0706,0,0.0,0.0706
+43-5031.00,Public Safety Telecommunicators,18,18,0,0,0.0,0.0668,0.0668,0.0668,0,0.0,0.0668
+43-5032.00,"Dispatchers, Except Police, Fire, and Ambulance",12,12,0,0,0.0,0.1293,0.1293,0.1293,0,0.0,0.1293
+43-5041.00,"Meter Readers, Utilities",15,13,0,2,0.1207,0.0,0.0,0.1207,0,0.1207,0.0
+43-5051.00,Postal Service Clerks,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+43-5052.00,Postal Service Mail Carriers,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+43-5053.00,"Postal Service Mail Sorters, Processors, and Processing Machine Operators",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+43-5061.00,"Production, Planning, and Expediting Clerks",17,17,0,0,0.0,0.0845,0.0845,0.0845,0,0.0,0.0845
+43-5071.00,"Shipping, Receiving, and Inventory Clerks",11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+43-5111.00,"Weighers, Measurers, Checkers, and Samplers, Recordkeeping",18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+43-6011.00,Executive Secretaries and Executive Administrative Assistants,22,22,0,0,0.0,0.2067,0.2067,0.2067,0,0.0,0.2067
+43-6012.00,Legal Secretaries and Administrative Assistants,14,14,0,0,0.0,0.0997,0.0997,0.0997,0,0.0,0.0997
+43-6013.00,Medical Secretaries and Administrative Assistants,15,15,0,0,0.0,0.2626,0.2626,0.2626,0,0.0,0.2626
+43-6014.00,"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive",31,31,0,0,0.0,0.3835,0.3835,0.3835,0,0.0,0.3835
+43-9021.00,Data Entry Keyers,9,9,0,0,0.0,0.1104,0.1104,0.1104,0,0.0,0.1104
+43-9022.00,Word Processors and Typists,19,19,0,0,0.0,0.2604,0.2604,0.2604,0,0.0,0.2604
+43-9031.00,Desktop Publishers,18,18,0,0,0.0,0.3919,0.3919,0.3919,0,0.0,0.3919
+43-9041.00,Insurance Claims and Policy Processing Clerks,21,21,0,0,0.0,0.1532,0.1532,0.1532,0,0.0,0.1532
+43-9051.00,"Mail Clerks and Mail Machine Operators, Except Postal Service",29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+43-9061.00,"Office Clerks, General",20,20,0,0,0.0,0.4119,0.4119,0.4119,0,0.0,0.4119
+43-9071.00,"Office Machine Operators, Except Computer",18,18,0,0,0.0,0.048,0.048,0.048,0,0.0,0.048
+43-9081.00,Proofreaders and Copy Markers,11,11,0,0,0.0,0.1095,0.1095,0.1095,0,0.0,0.1095
+43-9111.00,Statistical Assistants,16,14,0,2,0.1003,0.3483,0.3871,0.4486,0,0.0999,0.3483
+45-1011.00,"First-Line Supervisors of Farming, Fishing, and Forestry Workers",27,27,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-2011.00,Agricultural Inspectors,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-2021.00,Animal Breeders,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-2041.00,"Graders and Sorters, Agricultural Products",5,5,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-2091.00,Agricultural Equipment Operators,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-2092.00,"Farmworkers and Laborers, Crop, Nursery, and Greenhouse",26,26,0,0,0.0,0.0372,0.0372,0.0372,0,0.0,0.0372
+45-2093.00,"Farmworkers, Farm, Ranch, and Aquacultural Animals",19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-3031.00,Fishing and Hunting Workers,29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-4011.00,Forest and Conservation Workers,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-4021.00,Fallers,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-4022.00,Logging Equipment Operators,9,9,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+45-4023.00,Log Graders and Scalers,12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-1011.00,First-Line Supervisors of Construction Trades and Extraction Workers,15,15,0,0,0.0,0.0798,0.0798,0.0798,0,0.0,0.0798
+47-1011.03,Solar Energy Installation Managers,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2011.00,Boilermakers,18,17,0,1,0.065,0.0,0.0,0.065,0,0.0651,0.0
+47-2021.00,Brickmasons and Blockmasons,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2022.00,Stonemasons,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2031.00,Carpenters,29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2041.00,Carpet Installers,17,16,0,1,0.0497,0.0,0.0,0.0497,0,0.0496,0.0
+47-2042.00,"Floor Layers, Except Carpet, Wood, and Hard Tiles",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2043.00,Floor Sanders and Finishers,7,7,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2044.00,Tile and Stone Setters,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2051.00,Cement Masons and Concrete Finishers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2053.00,Terrazzo Workers and Finishers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2061.00,Construction Laborers,27,27,0,0,0.0,0.0599,0.0599,0.0599,0,0.0,0.0599
+47-2071.00,"Paving, Surfacing, and Tamping Equipment Operators",20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2072.00,Pile Driver Operators,5,5,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2073.00,Operating Engineers and Other Construction Equipment Operators,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2081.00,Drywall and Ceiling Tile Installers,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2082.00,Tapers,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2111.00,Electricians,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2121.00,Glaziers,27,27,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2131.00,"Insulation Workers, Floor, Ceiling, and Wall",10,10,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2132.00,"Insulation Workers, Mechanical",9,9,0,0,0.0,0.0891,0.0891,0.0891,0,0.0,0.0891
+47-2141.00,"Painters, Construction and Maintenance",17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2142.00,Paperhangers,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2151.00,Pipelayers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2152.00,"Plumbers, Pipefitters, and Steamfitters",30,30,0,0,0.0,0.042,0.042,0.042,0,0.0,0.042
+47-2152.04,Solar Thermal Installers and Technicians,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2161.00,Plasterers and Stucco Masons,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2171.00,Reinforcing Iron and Rebar Workers,9,7,0,2,0.2123,0.0,0.0,0.2123,0,0.2122,0.0
+47-2181.00,Roofers,25,25,0,0,0.0,0.0296,0.0296,0.0296,0,0.0,0.0296
+47-2211.00,Sheet Metal Workers,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-2221.00,Structural Iron and Steel Workers,20,18,0,2,0.1278,0.0738,0.0846,0.2016,2,0.0,0.0738
+47-2231.00,Solar Photovoltaic Installers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-3011.00,"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters",15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-3012.00,Helpers--Carpenters,19,18,0,1,0.0485,0.0,0.0,0.0485,0,0.0488,0.0
+47-3013.00,Helpers--Electricians,25,24,0,1,0.0107,0.0,0.0,0.0107,0,0.0106,0.0
+47-3014.00,"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons",11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-3015.00,"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters",15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-3016.00,Helpers--Roofers,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4011.00,Construction and Building Inspectors,19,19,0,0,0.0,0.1094,0.1094,0.1094,0,0.0,0.1094
+47-4011.01,Energy Auditors,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4021.00,Elevator and Escalator Installers and Repairers,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4031.00,Fence Erectors,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4041.00,Hazardous Materials Removal Workers,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4051.00,Highway Maintenance Workers,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4061.00,Rail-Track Laying and Maintenance Equipment Operators,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4071.00,Septic Tank Servicers and Sewer Pipe Cleaners,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4091.00,Segmental Pavers,12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-4099.03,Weatherization Installers and Technicians,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5011.00,"Derrick Operators, Oil and Gas",15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5012.00,"Rotary Drill Operators, Oil and Gas",21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5013.00,"Service Unit Operators, Oil and Gas",19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5022.00,"Excavating and Loading Machine and Dragline Operators, Surface Mining",16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5023.00,"Earth Drillers, Except Oil and Gas",28,28,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5032.00,"Explosives Workers, Ordnance Handling Experts, and Blasters",22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5041.00,Continuous Mining Machine Operators,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5043.00,"Roof Bolters, Mining",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5044.00,"Loading and Moving Machine Operators, Underground Mining",25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5051.00,"Rock Splitters, Quarry",9,9,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+47-5071.00,"Roustabouts, Oil and Gas",13,11,0,2,0.205,0.0,0.0,0.205,0,0.2048,0.0
+47-5081.00,Helpers--Extraction Workers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-1011.00,"First-Line Supervisors of Mechanics, Installers, and Repairers",22,22,0,0,0.0,0.1224,0.1224,0.1224,0,0.0,0.1224
+49-2011.00,"Computer, Automated Teller, and Office Machine Repairers",25,25,0,0,0.0,0.1336,0.1336,0.1336,0,0.0,0.1336
+49-2021.00,"Radio, Cellular, and Tower Equipment Installers and Repairers",18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-2022.00,"Telecommunications Equipment Installers and Repairers, Except Line Installers",40,40,0,0,0.0,0.0375,0.0375,0.0375,0,0.0,0.0375
+49-2091.00,Avionics Technicians,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-2092.00,"Electric Motor, Power Tool, and Related Repairers",31,31,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-2093.00,"Electrical and Electronics Installers and Repairers, Transportation Equipment",15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-2094.00,"Electrical and Electronics Repairers, Commercial and Industrial Equipment",20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-2095.00,"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay",15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-2096.00,"Electronic Equipment Installers and Repairers, Motor Vehicles",12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-2097.00,Audiovisual Equipment Installers and Repairers,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-2098.00,Security and Fire Alarm Systems Installers,16,16,0,0,0.0,0.0335,0.0335,0.0335,0,0.0,0.0335
+49-3011.00,Aircraft Mechanics and Service Technicians,38,38,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3021.00,Automotive Body and Related Repairers,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3022.00,Automotive Glass Installers and Repairers,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3023.00,Automotive Service Technicians and Mechanics,30,30,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3031.00,Bus and Truck Mechanics and Diesel Engine Specialists,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3041.00,Farm Equipment Mechanics and Service Technicians,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3042.00,"Mobile Heavy Equipment Mechanics, Except Engines",20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3043.00,Rail Car Repairers,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3051.00,Motorboat Mechanics and Service Technicians,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3052.00,Motorcycle Mechanics,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3053.00,Outdoor Power Equipment and Other Small Engine Mechanics,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3091.00,Bicycle Repairers,18,16,0,2,0.1427,0.0,0.0,0.1427,0,0.1426,0.0
+49-3092.00,Recreational Vehicle Service Technicians,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-3093.00,Tire Repairers and Changers,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9011.00,Mechanical Door Repairers,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9012.00,"Control and Valve Installers and Repairers, Except Mechanical Door",32,32,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9021.00,"Heating, Air Conditioning, and Refrigeration Mechanics and Installers",30,30,0,0,0.0,0.0348,0.0348,0.0348,0,0.0,0.0348
+49-9031.00,Home Appliance Repairers,29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9041.00,Industrial Machinery Mechanics,16,16,0,0,0.0,0.0427,0.0427,0.0427,0,0.0,0.0427
+49-9043.00,"Maintenance Workers, Machinery",18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9044.00,Millwrights,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9045.00,"Refractory Materials Repairers, Except Brickmasons",10,10,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9051.00,Electrical Power-Line Installers and Repairers,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9052.00,Telecommunications Line Installers and Repairers,20,19,0,1,0.0736,0.0,0.0,0.0736,1,0.0,0.0
+49-9061.00,Camera and Photographic Equipment Repairers,15,15,0,0,0.0,0.0311,0.0311,0.0311,0,0.0,0.0311
+49-9062.00,Medical Equipment Repairers,20,18,0,2,0.1235,0.0,0.0,0.1235,1,0.0389,0.0
+49-9063.00,Musical Instrument Repairers and Tuners,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9064.00,Watch and Clock Repairers,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9071.00,"Maintenance and Repair Workers, General",27,27,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9081.00,Wind Turbine Service Technicians,12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9091.00,"Coin, Vending, and Amusement Machine Servicers and Repairers",18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9092.00,Commercial Divers,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9094.00,Locksmiths and Safe Repairers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9095.00,Manufactured Building and Mobile Home Installers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9096.00,Riggers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9097.00,Signal and Track Switch Repairers,12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9098.00,"Helpers--Installation, Maintenance, and Repair Workers",16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+49-9099.01,Geothermal Technicians,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-1011.00,First-Line Supervisors of Production and Operating Workers,20,20,0,0,0.0,0.0321,0.0321,0.0321,0,0.0,0.0321
+51-2011.00,"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers",26,26,0,0,0.0,0.075,0.075,0.075,0,0.0,0.075
+51-2021.00,"Coil Winders, Tapers, and Finishers",11,11,0,0,0.0,0.0862,0.0862,0.0862,0,0.0,0.0862
+51-2022.00,Electrical and Electronic Equipment Assemblers,17,17,0,0,0.0,0.066,0.066,0.066,0,0.0,0.066
+51-2023.00,Electromechanical Equipment Assemblers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-2031.00,Engine and Other Machine Assemblers,12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-2041.00,Structural Metal Fabricators and Fitters,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-2051.00,Fiberglass Laminators and Fabricators,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-2061.00,Timing Device Assemblers and Adjusters,17,17,0,0,0.0,0.0445,0.0445,0.0445,0,0.0,0.0445
+51-2092.00,Team Assemblers,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-3011.00,Bakers,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-3021.00,Butchers and Meat Cutters,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-3022.00,"Meat, Poultry, and Fish Cutters and Trimmers",12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-3023.00,Slaughterers and Meat Packers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-3091.00,"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders",19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-3092.00,Food Batchmakers,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-3093.00,Food Cooking Machine Operators and Tenders,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4021.00,"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic",16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4022.00,"Forging Machine Setters, Operators, and Tenders, Metal and Plastic",12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4023.00,"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic",19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4031.00,"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic",31,30,0,1,0.0141,0.0,0.0,0.0141,0,0.014,0.0
+51-4032.00,"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic",17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4033.00,"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic",18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4034.00,"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic",18,17,0,1,0.0534,0.0,0.0,0.0534,0,0.0532,0.0
+51-4035.00,"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic",15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4041.00,Machinists,29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4051.00,Metal-Refining Furnace Operators and Tenders,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4052.00,"Pourers and Casters, Metal",16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4061.00,"Model Makers, Metal and Plastic",16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4062.00,"Patternmakers, Metal and Plastic",15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4071.00,Foundry Mold and Coremakers,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4072.00,"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic",29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4081.00,"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic",21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4111.00,Tool and Die Makers,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4121.00,"Welders, Cutters, Solderers, and Brazers",29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4122.00,"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders",29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4191.00,"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic",23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4192.00,"Layout Workers, Metal and Plastic",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4193.00,"Plating Machine Setters, Operators, and Tenders, Metal and Plastic",33,33,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-4194.00,"Tool Grinders, Filers, and Sharpeners",18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-5111.00,Prepress Technicians and Workers,15,15,0,0,0.0,0.1027,0.1027,0.1027,0,0.0,0.1027
+51-5112.00,Printing Press Operators,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-5113.00,Print Binding and Finishing Workers,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-6011.00,Laundry and Dry-Cleaning Workers,32,32,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-6021.00,"Pressers, Textile, Garment, and Related Materials",28,28,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-6031.00,Sewing Machine Operators,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-6041.00,Shoe and Leather Workers and Repairers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-6042.00,Shoe Machine Operators and Tenders,19,18,0,1,0.0729,0.0,0.0,0.0729,0,0.0731,0.0
+51-6051.00,"Sewers, Hand",11,10,0,1,0.0694,0.0,0.0,0.0694,0,0.0694,0.0
+51-6052.00,"Tailors, Dressmakers, and Custom Sewers",22,22,0,0,0.0,0.0269,0.0269,0.0269,0,0.0,0.0269
+51-6061.00,Textile Bleaching and Dyeing Machine Operators and Tenders,23,22,0,1,0.049,0.036,0.0379,0.085,1,0.0,0.036
+51-6062.00,"Textile Cutting Machine Setters, Operators, and Tenders",18,18,0,0,0.0,0.0385,0.0385,0.0385,0,0.0,0.0385
+51-6063.00,"Textile Knitting and Weaving Machine Setters, Operators, and Tenders",19,19,0,0,0.0,0.028,0.028,0.028,0,0.0,0.028
+51-6064.00,"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders",23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-6091.00,"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers",17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-6092.00,Fabric and Apparel Patternmakers,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-6093.00,Upholsterers,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-7011.00,Cabinetmakers and Bench Carpenters,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-7021.00,Furniture Finishers,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-7031.00,"Model Makers, Wood",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-7032.00,"Patternmakers, Wood",20,20,0,0,0.0,0.0413,0.0413,0.0413,0,0.0,0.0413
+51-7041.00,"Sawing Machine Setters, Operators, and Tenders, Wood",22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-7042.00,"Woodworking Machine Setters, Operators, and Tenders, Except Sawing",25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-8011.00,Nuclear Power Reactor Operators,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-8012.00,Power Distributors and Dispatchers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-8013.00,Power Plant Operators,22,22,0,0,0.0,0.0549,0.0549,0.0549,0,0.0,0.0549
+51-8013.03,Biomass Plant Technicians,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-8013.04,Hydroelectric Plant Technicians,21,21,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-8021.00,Stationary Engineers and Boiler Operators,25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-8031.00,Water and Wastewater Treatment Plant and System Operators,8,8,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-8091.00,Chemical Plant and System Operators,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-8092.00,Gas Plant Operators,19,19,0,0,0.0,0.0779,0.0779,0.0779,0,0.0,0.0779
+51-8093.00,"Petroleum Pump System Operators, Refinery Operators, and Gaugers",24,24,0,0,0.0,0.0506,0.0506,0.0506,0,0.0,0.0506
+51-8099.01,Biofuels Processing Technicians,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9011.00,Chemical Equipment Operators and Tenders,24,23,0,1,0.0431,0.0,0.0,0.0431,0,0.0432,0.0
+51-9012.00,"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders",20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9021.00,"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders",21,21,0,0,0.0,0.0472,0.0472,0.0472,0,0.0,0.0472
+51-9022.00,"Grinding and Polishing Workers, Hand",17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9023.00,"Mixing and Blending Machine Setters, Operators, and Tenders",20,20,0,0,0.0,0.0544,0.0544,0.0544,0,0.0,0.0544
+51-9031.00,"Cutters and Trimmers, Hand",18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9032.00,"Cutting and Slicing Machine Setters, Operators, and Tenders",28,28,0,0,0.0,0.0546,0.0546,0.0546,0,0.0,0.0546
+51-9041.00,"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders",26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9051.00,"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders",17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9061.00,"Inspectors, Testers, Sorters, Samplers, and Weighers",31,31,0,0,0.0,0.0259,0.0259,0.0259,0,0.0,0.0259
+51-9071.00,Jewelers and Precious Stone and Metal Workers,30,27,0,3,0.0909,0.0,0.0,0.0909,0,0.0908,0.0
+51-9071.06,Gem and Diamond Workers,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9081.00,Dental Laboratory Technicians,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9082.00,Medical Appliance Technicians,16,15,0,1,0.052,0.0,0.0,0.052,0,0.0517,0.0
+51-9083.00,Ophthalmic Laboratory Technicians,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9111.00,Packaging and Filling Machine Operators and Tenders,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9123.00,"Painting, Coating, and Decorating Workers",9,9,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9124.00,"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders",23,23,0,0,0.0,0.0296,0.0296,0.0296,0,0.0,0.0296
+51-9141.00,Semiconductor Processing Technicians,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9151.00,Photographic Process Workers and Processing Machine Operators,27,27,0,0,0.0,0.0282,0.0282,0.0282,0,0.0,0.0282
+51-9161.00,Computer Numerically Controlled Tool Operators,27,27,0,0,0.0,0.0245,0.0245,0.0245,0,0.0,0.0245
+51-9162.00,Computer Numerically Controlled Tool Programmers,16,15,0,1,0.0324,0.1477,0.1526,0.1801,0,0.0324,0.1477
+51-9191.00,Adhesive Bonding Machine Operators and Tenders,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9192.00,"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders",11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9193.00,Cooling and Freezing Equipment Operators and Tenders,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9194.00,Etchers and Engravers,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9195.00,"Molders, Shapers, and Casters, Except Metal and Plastic",22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9195.03,"Stone Cutters and Carvers, Manufacturing",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9195.04,"Glass Blowers, Molders, Benders, and Finishers",19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9195.05,"Potters, Manufacturing",23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9196.00,"Paper Goods Machine Setters, Operators, and Tenders",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9197.00,Tire Builders,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+51-9198.00,Helpers--Production Workers,34,34,0,0,0.0,0.0653,0.0653,0.0653,0,0.0,0.0653
+53-1041.00,Aircraft Cargo Handling Supervisors,6,6,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-1042.00,"First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand",24,24,0,0,0.0,0.048,0.048,0.048,0,0.0,0.048
+53-1042.01,Recycling Coordinators,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-1043.00,First-Line Supervisors of Material-Moving Machine and Vehicle Operators,19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-1044.00,First-Line Supervisors of Passenger Attendants,19,19,0,0,0.0,0.0677,0.0677,0.0677,0,0.0,0.0677
+53-2011.00,"Airline Pilots, Copilots, and Flight Engineers",24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-2012.00,Commercial Pilots,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-2021.00,Air Traffic Controllers,23,22,0,1,0.0629,0.0,0.0,0.0629,1,0.0,0.0
+53-2022.00,Airfield Operations Specialists,27,27,0,0,0.0,0.0372,0.0372,0.0372,0,0.0,0.0372
+53-2031.00,Flight Attendants,25,24,0,1,0.0484,0.0409,0.043,0.0893,0,0.0483,0.0409
+53-3011.00,"Ambulance Drivers and Attendants, Except Emergency Medical Technicians",11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-3031.00,Driver/Sales Workers,11,11,0,0,0.0,0.1142,0.1142,0.1142,0,0.0,0.1142
+53-3032.00,Heavy and Tractor-Trailer Truck Drivers,29,28,1,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-3033.00,Light Truck Drivers,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-3051.00,"Bus Drivers, School",17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-3052.00,"Bus Drivers, Transit and Intercity",14,13,0,1,0.085,0.0,0.0,0.085,0,0.0849,0.0
+53-3053.00,Shuttle Drivers and Chauffeurs,26,26,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-4011.00,Locomotive Engineers,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-4013.00,"Rail Yard Engineers, Dinkey Operators, and Hostlers",23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-4022.00,"Railroad Brake, Signal, and Switch Operators and Locomotive Firers",25,25,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-4031.00,Railroad Conductors and Yardmasters,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-4041.00,Subway and Streetcar Operators,10,10,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-5011.00,Sailors and Marine Oilers,24,24,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-5021.00,"Captains, Mates, and Pilots of Water Vessels",29,29,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-5022.00,Motorboat Operators,16,16,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-5031.00,Ship Engineers,17,17,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6011.00,Bridge and Lock Tenders,18,18,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6021.00,Parking Attendants,15,15,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6031.00,Automotive and Watercraft Service Attendants,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6032.00,Aircraft Service Attendants,11,11,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6041.00,Traffic Technicians,22,22,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6051.00,Transportation Inspectors,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6051.01,Aviation Inspectors,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6051.07,"Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation",20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-6061.00,Passenger Attendants,12,12,0,0,0.0,0.0662,0.0662,0.0662,0,0.0,0.0662
+53-7011.00,Conveyor Operators and Tenders,23,23,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7021.00,Crane and Tower Operators,11,10,0,1,0.1007,0.0,0.0,0.1007,0,0.1008,0.0
+53-7031.00,Dredge Operators,6,6,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7041.00,Hoist and Winch Operators,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7051.00,Industrial Truck and Tractor Operators,9,9,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7061.00,Cleaners of Vehicles and Equipment,20,20,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7062.00,"Laborers and Freight, Stock, and Material Movers, Hand",13,12,0,1,0.035,0.0,0.0,0.035,0,0.0352,0.0
+53-7062.04,Recycling and Reclamation Workers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7063.00,Machine Feeders and Offbearers,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7064.00,"Packers and Packagers, Hand",12,12,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7065.00,Stockers and Order Fillers,30,30,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7071.00,Gas Compressor and Gas Pumping Station Operators,13,13,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7072.00,"Pump Operators, Except Wellhead Pumpers",14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7073.00,Wellhead Pumpers,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7081.00,Refuse and Recyclable Material Collectors,14,14,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
+53-7121.00,"Tank Car, Truck, and Ship Loaders",19,19,0,0,0.0,0.0,0.0,0.0,0,0.0,0.0
