@@ -21,6 +21,14 @@ GROUP_SOC = {"software-developer": "15-1252.00", "qa-tester": "15-1253.00", "dat
 # A phrase is phase-diagnostic only if one of these fires; everything else (tools, languages, soft skills,
 # credentials, domains) is neutral. First match wins. Draft, unreviewed.
 PHRASE_RULES = [
+    # Clearance and polygraph requirements are screening requirements, like a background check, so neutral. Only
+    # requirements: "customs clearance", "clearance testing", "medical clearance" and work about clearances
+    # ("security clearance management", "clearance investigation") keep the tag the rules below give them.
+    ("neutral", r"^(?!.*\b(management|investigations?|monitoring|analytics|assessments?|coordination|"
+                r"test(s|ing)?|processing|adjudication)\b)"
+                r".*(\b(security|government|govt|federal|dod|doe|dhs)\b.*\bclearances?\b|\bts\s*/?\s*sci\b|"
+                r"\btop\s*secret|\btopsecret|\bsecret(\s*level)?\s+clearance|\bpublic trust clearance|"
+                r"\bpolygraph\b|\b(full scope|fs|ci)\s*(poly|polly)\b|\bpolyclearance\b)"),
     ("neutral", r"\b(communication|teamwork|collaborat\w*|interpersonal|problem[- ]?solving|analytical|attention to detail|"
                 r"critical thinking|time management|organization(al)? skills|customer service|self[- ]motivated)\b"),
     ("neutral", r"401\(?k|\binsurance\b|\bpto\b|paid|benefits?\b|compensation|tuition|\bdrug (test|screen)|background check|"
