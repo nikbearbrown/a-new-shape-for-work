@@ -427,7 +427,7 @@ function drawTasks() {
       const body = document.createElement("div"); body.className = "task-body";
       const mx = Math.max(...t[6], 1);
       body.innerHTML = `<div>Frequency ratings (share of respondents) · mean category ${t[5].toFixed(1)} · importance ${t[2].toFixed(2)} · relevant to ${t[3]}%</div>
-        ${t[9] > 0 ? `<div><b>Observed AI use:</b> task coverage ${t[9].toFixed(2)} in the Anthropic Economic Index</div>` : t[9] === 0 ? `<div>No observed AI use in the Anthropic Economic Index sample.</div>` : ""}
+        ${t[9] > 0 ? `<div><b>Observed AI use:</b> task coverage ${t[9].toFixed(2)} in the Anthropic Economic Index</div>` : t[9] === 0 ? `<div>Published score: zero. This does not rule out Claude use.</div>` : `<div>No linked score for this task; usage is unknown.</div>`}
         <div class="ftbar">${t[6].map(v => `<div style="height:${Math.max(2, v / mx * 100)}%" title="${v}%"></div>`).join("")}</div>
         <div class="ftlab">${FT_SHORT.map((s, i) => `<span>${s}<br>${t[6][i]}%</span>`).join("")}</div>
         <div style="margin-top:6px">Work activities that set its phase:</div>`;
@@ -668,8 +668,8 @@ function drawAI() {
   const o = OCC.get(state.soc); if (!o || !o.c) return;
   const tot = o.p[state.model], cov = o.c[state.model];
   document.getElementById("ai-title").textContent = o.title;
-  document.getElementById("ai-total").textContent = `${pct(d3.sum(cov), 1)} of estimated effort in covered tasks · ${o.tasks.filter(t => t[9] > 0).length} of ${o.tasks.length} tasks covered`;
-  legend(document.getElementById("ai-legend"), `<span><i class="sw" style="background:var(--ink-2)"></i>solid = tasks with observed AI use</span><span><i class="sw" style="background:var(--ink-2);opacity:.25"></i>pale = no observed use</span>`);
+  document.getElementById("ai-total").textContent = `${pct(d3.sum(cov), 1)} of the modeled index weighted by Claude evidence · ${o.tasks.filter(t => t[9] > 0).length} of ${o.tasks.length} tasks with positive scores · ${o.tasks.filter(t => t[9] == null).length} tasks with unknown scores${o.unknown_share?.[state.model] != null ? " (" + pct(o.unknown_share[state.model], 1) + " of the modeled activity index)" : ""}`;
+  legend(document.getElementById("ai-legend"), `<span><i class="sw" style="background:var(--ink-2)"></i>solid = modeled index weighted by Claude evidence</span><span><i class="sw" style="background:var(--ink-2);opacity:.25"></i>pale = remainder, including any unknown scores</span>`);
   const el = document.getElementById("ai-svg"); el.innerHTML = "";
   const W = Math.max(300, el.clientWidth), H = 250, m = { t: 14, r: 8, b: 44, l: 40 };
   const svg = d3.select(el).append("svg").attr("viewBox", `0 0 ${W} ${H}`).attr("role", "img").attr("aria-label", `AI coverage by phase for ${o.title}`);
@@ -687,7 +687,7 @@ function drawAI() {
     const bx = x(p), bw = x.bandwidth();
     svg.append("path").attr("d", topRounded(bx, y(tot[i]), bw, y(0) - y(tot[i]), 4)).attr("fill", col(p)).attr("opacity", 0.25);
     if (cov[i] > 0) svg.append("rect").attr("x", bx).attr("y", y(cov[i]) + (tot[i] - cov[i] > 0.004 ? 1 : 0)).attr("width", bw).attr("height", Math.max(0, y(0) - y(cov[i]) - 1)).attr("fill", col(p));
-    if (tot[i] > 0.02) svg.append("text").attr("x", cx).attr("y", y(tot[i]) - 6).attr("text-anchor", "middle").style("font-size", "11px").style("fill", "var(--ink-2)").text(tot[i] > 0 ? pct(cov[i] / tot[i]) + " covered" : "");
+    if (tot[i] > 0.02) svg.append("text").attr("x", cx).attr("y", y(tot[i]) - 6).attr("text-anchor", "middle").style("font-size", "11px").style("fill", "var(--ink-2)").text(tot[i] > 0 ? pct(cov[i] / tot[i]) + " weighted" : "");
     svg.append("rect").attr("x", bx - 3).attr("y", m.t).attr("width", bw + 6).attr("height", H - m.b - m.t).attr("fill", "transparent")
       .on("pointermove", ev => showTip(ev, `<b>${PH_LABEL[p]}</b><br>${pct(tot[i], 1)} of estimated effort<br>${pct(cov[i], 1)} in tasks with observed AI use (${tot[i] > 0 ? pct(cov[i] / tot[i]) : "–"} of the phase)<div class="m">coverage weighted by the Index's task value</div>`))
       .on("pointerleave", hideTip);

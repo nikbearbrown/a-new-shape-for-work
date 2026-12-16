@@ -12,6 +12,7 @@ Three effort models, all labelled ESTIMATED; none is time data:
 Also a cross-check from the Work Activities ratings: sum over GWAs of (IM - 1), each GWA split by its DWAs' phases.
 """
 import csv
+import hashlib
 import json
 import re
 from collections import Counter, defaultdict
@@ -41,19 +42,27 @@ AEI_TASKS = ROOT / "source/anthropic-economic-index/onet_task_statements.csv"
 PREDECESSORS = ROOT / "tags/predecessor-review.csv"
 
 
+def verified_input(path, digest):
+    try:
+        with path.open("rb") as stream:
+            actual = hashlib.sha256(stream.read()).hexdigest()
+    except OSError as exc:
+        raise SystemExit(f"Required AI evidence unavailable: {path}. Run scripts/fetch_sources.sh.") from exc
+    if actual != digest:
+        raise SystemExit(f"AI evidence checksum mismatch: {path}. Expected {digest}, got {actual}.")
+
+
 def load_aei():
-    """Anthropic Economic Index task coverage, keyed by lower-cased task text. Empty if not downloaded."""
-    if not AEI.exists():
-        return {}
+    """Anthropic Economic Index task coverage, keyed by lower-cased task text. Required and checksum-verified."""
+    verified_input(AEI, "85bee872db1d55d3e9a7f4e89da5ae4a5d59aa8ec875d728fbf4b7d820984616")
     key = lambda t: re.sub(r"\s+", " ", t.strip().lower())
     return {key(r["task"]): float(r["penetration"]) for r in csv.DictReader(open(AEI, encoding="utf-8"))}
 
 
 def load_aei_tasks():
     """The O*NET task list Anthropic published, keyed by (occupation, Task ID). Used only for tasks whose O*NET 31.0
-    text has no score: the same occupation and Task ID may carry an older wording that does. Empty if not downloaded."""
-    if not AEI_TASKS.exists():
-        return {}
+    text has no score: the same occupation and Task ID may carry an older wording that does. Required and checksum-verified."""
+    verified_input(AEI_TASKS, "82e4c418dc08475ef1263ad1e8c66ffa3357291370cd35ee1065ecea590597ec")
     return {(r["O*NET-SOC Code"], r["Task ID"]): r["Task"] for r in csv.DictReader(open(AEI_TASKS, encoding="utf-8-sig"))}
 
 
