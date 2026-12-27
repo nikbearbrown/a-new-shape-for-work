@@ -1,0 +1,20 @@
+measure,source,population,year,occupation_code,level,percent
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Less than high school diploma,0.00
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,High school diploma or equivalent,3.13
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Post-secondary certificate,1.67
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Some college courses,0.00
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Associate's degree,5.07
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Bachelor's degree,84.80
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Post-baccalaureate certificate,0.81
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Master's degree,4.52
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Post-master's certificate,0.00
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,First professional degree,0.00
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Doctoral degree,0.00
+Education required,"O*NET 31.0 Education.txt (Required Level of Education; scale RL)",O*NET incumbent survey respondents (N=22),08/2025,15-1252.00,Post-doctoral training,0.00
+Education workers actually hold,BLS Employment Projections Table 5.3,Workers 25 years and older,2023-24,15-1252,Less than high school diploma,0.6
+Education workers actually hold,BLS Employment Projections Table 5.3,Workers 25 years and older,2023-24,15-1252,High school diploma or equivalent,2.2
+Education workers actually hold,BLS Employment Projections Table 5.3,Workers 25 years and older,2023-24,15-1252,"Some college, no degree",7.3
+Education workers actually hold,BLS Employment Projections Table 5.3,Workers 25 years and older,2023-24,15-1252,Associate's degree,3.9
+Education workers actually hold,BLS Employment Projections Table 5.3,Workers 25 years and older,2023-24,15-1252,Bachelor's degree,51.7
+Education workers actually hold,BLS Employment Projections Table 5.3,Workers 25 years and older,2023-24,15-1252,Master's degree,30.2
+Education workers actually hold,BLS Employment Projections Table 5.3,Workers 25 years and older,2023-24,15-1252,Doctoral or professional degree,4.0
