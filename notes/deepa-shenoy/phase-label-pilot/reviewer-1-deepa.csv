@@ -1,0 +1,101 @@
+item,dwa_id,activity,context_iwa,phase,alternative_phase,uncertainty,reason
+1,4.A.1.b.3.a.7,Measure physical characteristics of forestry or agricultural products.,"Measure physical characteristics of materials, products, or equipment.",understand,check,high,Measurement may gather facts or verify product quality; no standard is stated.
+2,4.A.3.b.5.a.14,Maintain construction tools or equipment.,Maintain tools or equipment.,sustain,,low,Maintains construction equipment in working condition.
+3,4.A.4.a.5.a.5,Refer individuals to educational or work programs.,Assist others to access additional services or resources.,produce,coordinate,medium,Referral delivers assistance to individuals (rule 4).
+4,4.A.1.b.1.b.8,Identify job or employment opportunities.,Identify business or organizational opportunities.,understand,,low,Identifies available employment opportunities.
+5,4.A.3.a.3.c.3,Operate mining equipment.,Operate construction or excavation equipment.,produce,,low,Operates equipment to deliver mining output (rule 7).
+6,4.A.4.a.2.d.6,Communicate patient status to other health practitioners.,Confer with healthcare or other professionals about patient care.,coordinate,,low,Shares patient status to align practitioners' work (rule 5).
+7,4.A.2.b.3.a.1,Review professional literature to maintain professional knowledge.,Maintain current knowledge in area of expertise.,sustain,understand,medium,Maintains professional knowledge over time.
+8,4.A.1.a.2.b.16,Monitor operational procedures in technical environments to ensure conformance to standards.,Monitor operations to ensure adequate performance.,check,sustain,medium,Evaluates conformance to standards (rule 6).
+9,4.A.3.b.4.b.1,Repair furniture or upholstery.,Repair workpieces or products.,sustain,produce,high,"Restores furniture condition, though repair may itself be the service."
+10,4.A.1.a.2.e.8,Monitor nutrition related activities of individuals or groups.,Monitor health conditions of humans or animals.,sustain,understand,high,"Tracks nutrition over time, though the information may inform assessment."
+11,4.A.1.b.2.g.14,Inspect equipment to ensure safety or proper functioning.,"Inspect commercial, industrial, or production systems or equipment.",check,,low,Inspects equipment against safety or functioning expectations.
+12,4.A.4.a.1.e.4,Explain technical medical information to patients.,Explain medical information to patients or family members.,produce,,low,Delivers medical explanation to patients (rule 4).
+13,4.A.4.c.1.c.10,Take product orders from customers.,Execute financial transactions.,produce,,low,Delivers customer order-taking service.
+14,4.A.4.a.3.c.7,Provide notifications to customers or patrons.,"Provide information to guests, clients, or customers.",produce,coordinate,medium,Provides information as a customer-facing service (rule 5).
+15,4.A.4.c.3.e.1,"Order materials, supplies, or equipment.",Purchase goods or services.,sustain,produce,high,"Replenishes operational resources, though purchasing may be the service."
+16,4.A.3.a.2.m.2,Immerse objects or workpieces in cleaning or coating solutions.,Prepare industrial materials for processing or use.,produce,,low,Processes workpieces through cleaning or coating.
+17,4.A.4.c.3.c.1,Distribute instructional or library materials.,"Distribute materials, supplies, or resources.",produce,,low,Delivers instructional or library materials.
+18,4.A.3.a.2.aj.5,Build construction forms or molds.,Assemble products or work aids.,produce,,low,Fabricates construction forms or molds.
+19,4.A.2.a.4.a.7,"Analyze physical, survey, or geographic data.",Analyze environmental or geospatial data.,understand,produce,high,Analysis may inform subsequent work or be a delivered analytical product (rule 2).
+20,4.A.4.a.4.a.2,Develop business relationships.,Develop professional relationships or networks.,coordinate,produce,high,"Builds relationships to align business interactions, though relationship development may be a service."
+21,4.A.4.b.4.a.3,Supervise trainees.,Supervise personnel activities.,coordinate,,low,Directs trainees' work.
+22,4.A.1.a.1.b.6,Study blueprints or other instructions to determine equipment setup requirements.,Read documents or materials to inform work processes.,understand,,low,Studies instructions to identify setup requirements.
+23,4.A.3.a.2.au.3,Prepare biological samples for testing or analysis.,Prepare specimens or materials for testing.,understand,check,high,"Prepares samples to obtain information, though testing may judge conformity."
+24,4.A.3.a.2.ao.5,Mark reference points on construction materials.,Position materials or components for assembly.,produce,,low,Marks materials as part of construction work.
+25,4.A.3.a.1.a.6,Prepare materials or solutions for animal or plant use.,Prepare mixtures or solutions.,produce,,low,Creates materials or solutions for use.
+26,4.A.2.b.5.b.4,Schedule equipment maintenance.,Schedule operational activities.,plan,sustain,medium,Determines when maintenance will occur.
+27,4.A.3.b.6.h.18,Record research or operational data.,Maintain operational records.,sustain,produce,high,"Records ongoing data, though research records may be deliverables (rule 3)."
+28,4.A.2.a.2.a.5,Verify accuracy of financial information.,Evaluate the quality or accuracy of data.,check,,low,Verifies financial information against accuracy expectations.
+29,4.A.3.a.2.an.2,Remove workpieces from molds.,Remove workpieces from production equipment.,produce,,low,Removes workpieces as part of production.
+30,4.A.1.a.2.b.12,Monitor loading processes to ensure they are performed properly.,Monitor operations to ensure adequate performance.,check,sustain,medium,Judges whether loading is performed properly (rule 6).
+31,4.A.2.a.3.a.4,Review documents or materials for compliance with policies or regulations.,Examine materials or documentation for accuracy or compliance.,check,,low,Evaluates documents against policies or regulations.
+32,4.A.4.b.4.a.15,Supervise technical medical personnel.,Supervise personnel activities.,coordinate,,low,Directs technical medical personnel.
+33,4.A.3.a.2.al.1,Collect biological specimens from patients.,Collect environmental or biological samples.,understand,produce,high,"Collects specimens for medical information, though collection may be the delivered service."
+34,4.A.1.b.3.a.3,Measure physical or chemical properties of materials or objects.,"Measure physical characteristics of materials, products, or equipment.",understand,check,high,"Measures properties to obtain facts, with possible quality verification."
+35,4.A.3.a.3.k.3,Operate grounds maintenance equipment.,Operate agricultural or forestry equipment.,sustain,produce,high,"Maintains grounds through equipment operation, though grounds care may be the service."
+36,4.A.4.a.5.i.5,Assist students with special educational needs.,Assist individuals with special needs.,produce,,low,Provides educational assistance to students (rule 4).
+37,4.A.1.a.1.j.1,Research impacts of environmental conservation initiatives.,Investigate the environmental impact of industrial or development activities.,understand,produce,high,"Investigates environmental impacts, though findings may be delivered research (rule 2)."
+38,4.A.4.c.1.d.1,Issue permits or other legal documents.,Issue documentation.,produce,,low,Delivers permits or legal documents.
+39,4.A.1.b.3.a.14,Weigh materials to ensure compliance with specifications.,"Measure physical characteristics of materials, products, or equipment.",check,,low,Checks material weight against specifications.
+40,4.A.3.b.5.a.4,Maintain office equipment in proper operating condition.,Maintain tools or equipment.,sustain,,low,Keeps office equipment operational.
+41,4.A.4.a.2.d.5,Collaborate with healthcare professionals to plan or provide treatment.,Confer with healthcare or other professionals about patient care.,coordinate,plan,high,"Aligns healthcare professionals' work, though treatment planning is also explicit."
+42,4.A.1.b.1.b.2,Identify potential customers.,Identify business or organizational opportunities.,understand,,low,Identifies prospective customers.
+43,4.A.4.b.1.d.2,Direct productions or performances.,Coordinate artistic or entertainment activities.,coordinate,produce,high,"Directs people involved in performances, though artistic direction may be the output."
+44,4.A.4.a.5.j.3,Assist customers to ensure comfort or safety.,"Provide general assistance to others, such as customers, patrons, or motorists.",produce,sustain,medium,Delivers customer assistance for comfort or safety (rule 4).
+45,4.A.4.c.1.a.8,Process library materials.,Perform administrative or clerical activities.,produce,sustain,high,"Processes library materials as a service, though processing may maintain collections."
+46,4.A.4.b.1.d.1,Manage content of broadcasts or presentations.,Coordinate artistic or entertainment activities.,produce,coordinate,high,"Shapes broadcast content, though managing contributors may be the purpose."
+47,4.A.1.a.2.c.1,Monitor financial information.,Monitor financial data or activities.,sustain,understand,high,"Tracks financial conditions over time, though monitoring may inform decisions."
+48,4.A.4.b.4.j.35,Manage preparation of special meals or diets.,"Direct organizational operations, activities, or procedures.",coordinate,,low,Directs the work involved in preparing meals.
+49,4.A.3.a.1.f.3,Load or unload materials used in construction or extraction.,"Load products, materials, or equipment for transportation or further processing.",produce,,low,Performs material handling as part of construction or extraction.
+50,4.A.4.a.5.j.4,Assist patrons with entering or exiting vehicles or other forms of transportation.,"Provide general assistance to others, such as customers, patrons, or motorists.",produce,,low,Delivers transportation assistance to patrons (rule 4).
+51,4.A.4.a.2.c.18,Confer with others to conduct or arrange operational activities.,Communicate with others about operational plans or activities.,coordinate,plan,medium,Aligns operational work with others (rule 5).
+52,4.A.3.a.2.d.9,Bolt objects into place.,Assemble equipment or components.,produce,,low,Assembles objects by fastening them in place.
+53,4.A.3.a.2.e.3,Repair textiles or apparel.,Sew garments or materials.,sustain,produce,high,"Restores textiles to usable condition, though repair may be the delivered service."
+54,4.A.4.b.6.e.7,Recommend organizational process or policy changes.,Advise others on business or operational matters.,plan,coordinate,high,"Proposes future policy or process changes, though advice may align others' work."
+55,4.A.4.a.1.a.3,Discuss goods or services information with customers or patrons.,Explain technical details of products or services.,produce,understand,medium,Provides product information as customer service (rule 5).
+56,4.A.4.c.2.a.1,Audition or interview potential performers or staff members.,Perform recruiting or hiring activities.,coordinate,check,medium,Supports staffing through candidate interviews or auditions.
+57,4.A.3.a.1.o.3,Collect dirty dishes or other tableware.,Provide food or beverage services.,produce,sustain,medium,Delivers table-clearing as part of food service.
+58,4.A.1.b.1.a.6,"Attach identification information to products, items or containers.",Mark materials or objects for identification.,produce,sustain,high,"Labels items as part of processing, though identification may support ongoing tracking."
+59,4.A.2.b.5.b.2,Arrange maintenance activities.,Schedule operational activities.,plan,coordinate,medium,Arranges future maintenance work.
+60,4.A.4.b.6.b.3,Advise customers on the use of products or services.,Advise others on products or services.,produce,,low,Delivers product advice to customers (rule 4).
+61,4.A.3.a.2.q.4,Construct customized assistive medical or dental devices.,Fabricate medical devices.,produce,,low,Fabricates customized assistive devices.
+62,4.A.1.b.2.g.18,Inspect equipment to ensure proper functioning.,"Inspect commercial, industrial, or production systems or equipment.",check,,low,Inspects equipment against functioning expectations.
+63,4.A.2.a.1.g.8,Evaluate utility of software or hardware technologies.,"Evaluate the characteristics, usefulness, or performance of products or technologies.",check,understand,high,"Evaluates technology usefulness, though findings may inform selection."
+64,4.A.4.b.3.e.2,Instruct patients in the use of assistive equipment.,Train others to use equipment or products.,produce,,low,Delivers equipment instruction to patients (rule 4).
+65,4.A.3.a.1.c.5,Clean work areas.,"Clean tools, equipment, facilities, or work areas.",sustain,produce,medium,"Keeps work areas clean, though cleaning may be the delivered service."
+66,4.A.1.b.2.f.15,Inspect completed work to ensure proper functioning.,Inspect completed work or finished products.,check,,low,Inspects completed work against functioning expectations.
+67,4.A.1.a.2.a.9,Assess equipment functioning.,Monitor equipment operation.,check,sustain,high,"Assesses equipment functioning, though ongoing monitoring may maintain operation."
+68,4.A.1.a.1.l.2,"Collect medical information from patients, family members, or other medical professionals.",Collect information about patients or clients.,understand,,low,Collects medical information to establish patient facts.
+69,4.A.2.b.3.a.22,Study product information to acquire professional knowledge.,Maintain current knowledge in area of expertise.,understand,sustain,medium,"Acquires professional knowledge, though this may maintain expertise."
+70,4.A.1.a.1.w.6,Interview patients to gather medical information.,Interview people to obtain information.,understand,,low,Interviews patients to gather medical facts.
+71,4.A.1.a.2.i.3,Measure environmental characteristics.,Monitor environmental conditions.,understand,sustain,high,"Measures environmental conditions to obtain facts, though measurements may support ongoing monitoring."
+72,4.A.4.a.5.i.3,Assist clients in handling details of daily life.,Assist individuals with special needs.,produce,,low,Delivers daily-life assistance to clients (rule 4).
+73,4.A.4.a.2.h.6,Discuss design or technical features of products or services with technical personnel.,Communicate with others about specifications or project details.,coordinate,plan,medium,Aligns technical personnel on product or service features (rule 5).
+74,4.A.3.a.2.s.7,Dismantle heavy equipment or machinery.,Disassemble equipment.,produce,sustain,high,"Performs dismantling work, though disassembly may support maintenance."
+75,4.A.4.a.5.c.2,Administer basic health care or medical treatments.,Administer basic health care or medical treatments.,produce,,low,Delivers health care or treatment.
+76,4.A.2.b.3.a.4,Attend events to develop professional knowledge.,Maintain current knowledge in area of expertise.,understand,sustain,medium,"Develops professional knowledge, though this may maintain expertise."
+77,4.A.2.b.2.t.4,Design jewelry or decorative objects.,Create artistic designs or performances.,plan,produce,high,"Creates a design for future fabrication, though the design may itself be the product."
+78,4.A.3.b.2.f.5,"Develop policies or procedures for archives, museums or libraries.",Develop operational or technical procedures or standards.,plan,,low,Specifies future operational policies or procedures.
+79,4.A.3.a.2.m.3,Prepare excavation or extraction sites for commissioning or decommissioning.,Prepare industrial materials for processing or use.,produce,sustain,high,"Performs physical site preparation, though the work may support operational upkeep."
+80,4.A.3.a.4.a.3,Drive vehicles to transport individuals or equipment.,Operate transportation equipment or vehicles.,produce,,low,Delivers transportation by driving vehicles.
+81,4.A.2.a.4.i.1,Appraise environmental impact of regulations or policies.,Assess characteristics or impacts of regulations or policies.,understand,check,high,"Investigates policy impacts, though appraisal may involve judgment against criteria."
+82,4.A.4.c.1.a.1,Classify materials according to standard systems.,Perform administrative or clerical activities.,produce,sustain,high,"Classifies materials as a processing output, though classification may maintain records."
+83,4.A.4.b.1.g.1,Coordinate regulatory documentation activities.,Coordinate regulatory compliance activities.,coordinate,check,medium,Aligns regulatory documentation work rather than directly judging compliance.
+84,4.A.4.b.6.c.1,Advise others about environmental management or conservation.,Advise others on environmental sustainability or green practices.,produce,coordinate,high,"Delivers environmental advice, though advice may align colleagues' work (rule 4)."
+85,4.A.4.a.5.f.1,"Fit eyeglasses, contact lenses, or other vision aids.",Fit assistive devices to patients or clients.,produce,,low,Delivers fitting services to patients or clients.
+86,4.A.3.a.3.f.11,Operate equipment to print images or bind printed images together.,Operate industrial processing or production equipment.,produce,,low,Operates equipment to create printed products (rule 7).
+87,4.A.3.b.1.f.6,Enter information into databases or software programs.,Process digital or online data.,sustain,produce,high,"Maintains digital records, though data entry may itself be the deliverable (rule 3)."
+88,4.A.3.a.3.c.7,Operate equipment or vehicles to clear construction sites or move materials.,Operate construction or excavation equipment.,produce,,low,Operates equipment to deliver site clearing or material movement (rule 7).
+89,4.A.4.b.4.h.3,Direct fundraising or financing activities.,Manage budgets or finances.,coordinate,plan,medium,"Directs fundraising or financing work, though financial planning may be involved."
+90,4.A.3.a.2.ap.5,Package materials or products.,Package objects.,produce,,low,Packages materials as part of production or delivery.
+91,4.A.3.a.4.a.2,Navigate water vessels.,Operate transportation equipment or vehicles.,produce,,low,Operates vessels to deliver transportation (rule 7).
+92,4.A.2.a.2.a.9,Verify accuracy of financial or transactional data.,Evaluate the quality or accuracy of data.,check,,low,Verifies financial or transactional data for accuracy.
+93,4.A.1.b.2.l.2,"Test performance of electrical, electronic, mechanical, or integrated systems or equipment.",Test performance of equipment or systems.,check,,low,Tests equipment performance against expectations.
+94,4.A.3.a.3.g.2,Operate natural gas generation equipment.,Operate energy production or distribution equipment.,produce,,low,Operates equipment to generate energy (rule 7).
+95,4.A.2.b.6.a.4,Plan community programs or activities for the general public.,Plan events or programs.,plan,,low,Determines future community programs or activities.
+96,4.A.2.a.4.g.4,Evaluate energy production data.,Analyze data to improve operations.,understand,produce,high,"Evaluates energy data to inform operations, though analysis may be delivered (rule 2)."
+97,4.A.3.a.2.v.1,Adjust position of molds during processing.,Position tools or equipment.,produce,sustain,medium,"Adjusts molds as part of processing, though adjustment may maintain operation."
+98,4.A.1.b.2.i.5,Measure the physical or physiological attributes of patients.,Examine people or animals to assess health conditions or physical characteristics.,understand,check,high,"Measures patient attributes to obtain clinical facts, though measurements may assess standards."
+99,4.A.2.a.4.b.7,Analyze consumer trends.,Analyze market or industry conditions.,understand,produce,high,"Analyzes trends to inform decisions, though analysis may be delivered (rule 2)."
+100,4.A.1.b.2.l.6,Measure equipment outputs.,Test performance of equipment or systems.,check,understand,high,"Measures equipment outputs in a testing context, though measurement may simply gather facts."
